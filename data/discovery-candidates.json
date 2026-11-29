@@ -1,8 +1,8 @@
 [
   {
-    "id": "auto-1414925105",
-    "name": "linuxlive-distro",
-    "description": "Template: make your own live Linux distro from one YAML file. GitHub Actions builds the ISO and boot-tests it.",
+    "id": "auto-1381341231",
+    "name": "kidux",
+    "description": "A Linux for a child's first computer: a complete, safe system with no distractions and learning modules ready to use (Scratch, ScratchJr, GCompris, Blockly Games, Tux Typing). An adult decides what each child may use and for how long. Free for families, built on Debian, in English and Spanish.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -18,21 +18,51 @@
       "x86_64"
     ],
     "difficulty": "Intermediate",
-    "license": "MIT-0",
+    "license": "GPL-3.0",
     "openSource": true,
-    "website": "https://linuxlive.com",
-    "download": "https://github.com/Eric-Ness/linuxlive-distro",
-    "docs": "https://github.com/Eric-Ness/linuxlive-distro",
-    "sourceRepository": "https://github.com/Eric-Ness/linuxlive-distro",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-21T21:45:48Z",
+    "website": "https://kidux.org",
+    "download": "https://github.com/othermore/kidux",
+    "docs": "https://github.com/othermore/kidux",
+    "sourceRepository": "https://github.com/othermore/kidux",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-25T18:52:47Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1441840416",
-    "name": "nizho",
-    "description": "A desktop Linux with privacy settings on by default, on an immutable (bootc) base. Developer preview.",
+    "id": "auto-1411179865",
+    "name": "kOS",
+    "description": "This is kOS- a custom linux distro. (in v1.4 soon to be released)",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://kaidevious.github.io/kOS/",
+    "download": "https://github.com/KaiDevious/kOS",
+    "docs": "https://github.com/KaiDevious/kOS",
+    "sourceRepository": "https://github.com/KaiDevious/kOS",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T01:36:26Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1455803194",
+    "name": "kwickos",
+    "description": "KwickOS is one of the world's fastest, smallest Linux distro with the latest stable kernel! Desktop/Gaming/AI version also available!",
     "type": "Linux",
     "category": [
       "Linux",
@@ -50,12 +80,192 @@
     "difficulty": "Intermediate",
     "license": "NOASSERTION",
     "openSource": true,
-    "website": "https://nizho-os.github.io/nizho/",
-    "download": "https://github.com/nizho-os/nizho",
-    "docs": "https://github.com/nizho-os/nizho",
-    "sourceRepository": "https://github.com/nizho-os/nizho",
-    "discoveredAt": "2026-11-22T11:36:20.632Z",
-    "lastActivity": "2026-11-22T08:00:29Z",
+    "website": "https://metaspartan.github.io/kwickos/",
+    "download": "https://github.com/metaspartan/kwickos",
+    "docs": "https://github.com/metaspartan/kwickos",
+    "sourceRepository": "https://github.com/metaspartan/kwickos",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T01:55:32Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1106787721",
+    "name": "lfs.ports",
+    "description": "Ports package build collection for LFS / linux distro in general.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://github.com/lidgnulinux/lfs.ports",
+    "download": "https://github.com/lidgnulinux/lfs.ports",
+    "docs": "https://github.com/lidgnulinux/lfs.ports",
+    "sourceRepository": "https://github.com/lidgnulinux/lfs.ports",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-28T23:59:54Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-835587648",
+    "name": "loongarch-packages",
+    "description": "Arch Linux for Loong64's Patch Set",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://github.com/lcpu-club/loongarch-packages",
+    "download": "https://github.com/lcpu-club/loongarch-packages",
+    "docs": "https://github.com/lcpu-club/loongarch-packages",
+    "sourceRepository": "https://github.com/lcpu-club/loongarch-packages",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T11:11:12Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1421486557",
+    "name": "MacroMag-os",
+    "description": "MacroMag OS is a modern, Linux Distribution operating system powered by a stripped-down Linux Kernel and the Virtualized Object Shell (VOS). Built from the ground up in Rust and C, it eliminates legacy GNU clutter, boosts performance, and breathes new life into older hardware to fight e-waste. Available in open-source Community (GPL v3)",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://macromag-os.github.io/",
+    "download": "https://github.com/MacroMag-os/MacroMag-os",
+    "docs": "https://github.com/MacroMag-os/MacroMag-os",
+    "sourceRepository": "https://github.com/MacroMag-os/MacroMag-os",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T08:24:52Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1458075986",
+    "name": "MacroMag-os.github.io",
+    "description": "MacroMag OS is an experimental, open-source Linux distribution built from the ground up in Rust and C to eliminate legacy GNU userland clutter and reduce e-waste by running efficiently on older 64-bit hardware.  Instead of relying on traditional POSIX text-stream shells like Bash, MacroMag boots a stripped-down Linux kernel.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://macromag-os.github.io/",
+    "download": "https://github.com/MacroMag-os/MacroMag-os.github.io",
+    "docs": "https://github.com/MacroMag-os/MacroMag-os.github.io",
+    "sourceRepository": "https://github.com/MacroMag-os/MacroMag-os.github.io",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T08:52:50Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1454510432",
+    "name": "mandara-os",
+    "description": "A hyper-optimized, bloat-free Linux desktop built around Mandara Shell and MangoWM: a bootable Fedora image with the CachyOS kernel, sched-ext, Btrfs and a ready Rust toolchain, rebuilt with every Mandara release for x86_64 and aarch64.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "thehamdiz.github.io/mandara/",
+    "download": "https://github.com/theHamdiz/mandara-os",
+    "docs": "https://github.com/theHamdiz/mandara-os",
+    "sourceRepository": "https://github.com/theHamdiz/mandara-os",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-29T09:53:22Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1424385042",
+    "name": "MSD-Linux",
+    "description": "CardputerZero向けの高速起動・電源断に強いLinux / Fast-booting, power-fail-safe Linux for M5Stack CardputerZero",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-2.0",
+    "openSource": true,
+    "website": "https://muromi.moe",
+    "download": "https://github.com/uist1idrju3i/MSD-Linux",
+    "docs": "https://github.com/uist1idrju3i/MSD-Linux",
+    "sourceRepository": "https://github.com/uist1idrju3i/MSD-Linux",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T12:04:52Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -84,8 +294,8 @@
     "download": "https://github.com/ombra-os/ombra",
     "docs": "https://github.com/ombra-os/ombra",
     "sourceRepository": "https://github.com/ombra-os/ombra",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-19T07:08:30Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-26T02:30:21Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -114,15 +324,15 @@
     "download": "https://github.com/gabriel-rb-devc/OxyohanOS",
     "docs": "https://github.com/gabriel-rb-devc/OxyohanOS",
     "sourceRepository": "https://github.com/gabriel-rb-devc/OxyohanOS",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-21T20:41:40Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-28T21:53:14Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1360034476",
-    "name": "pkgcat",
-    "description": "Center of third-party software packages for GNU/Linux",
+    "id": "auto-1468919271",
+    "name": "pocketdistro",
+    "description": "Pocket Distro: real, unmodified Linux distributions (Debian, AlmaLinux, Fedora, Ubuntu, Arch…) on a non-jailbroken iPhone and iPad, from the App Store",
     "type": "Linux",
     "category": [
       "Linux",
@@ -138,14 +348,44 @@
       "x86_64"
     ],
     "difficulty": "Intermediate",
-    "license": "AGPL-3.0",
+    "license": "GPL-3.0",
     "openSource": true,
-    "website": "https://pkgcat.org",
-    "download": "https://github.com/guoyunhe/pkgcat",
-    "docs": "https://github.com/guoyunhe/pkgcat",
-    "sourceRepository": "https://github.com/guoyunhe/pkgcat",
-    "discoveredAt": "2026-11-22T11:36:20.632Z",
-    "lastActivity": "2026-11-22T08:43:53Z",
+    "website": "https://pocketdistro.com",
+    "download": "https://github.com/pocketdistro/pocketdistro",
+    "docs": "https://github.com/pocketdistro/pocketdistro",
+    "sourceRepository": "https://github.com/pocketdistro/pocketdistro",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T10:42:09Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1145154182",
+    "name": "prism",
+    "description": "A fully configured, stable-by-design, opinionated Linux. Powered by Nix. Refracts your system into isolated personas (Dev, Gamer, Custom) with atomic updates.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://prism.talesign.com/",
+    "download": "https://github.com/otaleghani/prism",
+    "docs": "https://github.com/otaleghani/prism",
+    "sourceRepository": "https://github.com/otaleghani/prism",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-25T09:39:46Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -174,75 +414,15 @@
     "download": "https://github.com/blue0x1/ps4-multiboot",
     "docs": "https://github.com/blue0x1/ps4-multiboot",
     "sourceRepository": "https://github.com/blue0x1/ps4-multiboot",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-20T21:11:31Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-25T05:36:16Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1448588461",
-    "name": "PulseOS",
-    "description": "A rolling-release Linux distribution based on Ubuntu.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://pulseos-linux.netlify.app",
-    "download": "https://github.com/PulseOS-linux/PulseOS",
-    "docs": "https://github.com/PulseOS-linux/PulseOS",
-    "sourceRepository": "https://github.com/PulseOS-linux/PulseOS",
-    "discoveredAt": "2026-11-22T11:36:20.631Z",
-    "lastActivity": "2026-11-22T10:29:20Z",
-    "discoveryScore": 5,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1110269929",
-    "name": "puppy-linux-kernel-maker",
-    "description": "Just a simple kernel builder for puppy linux",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-2.0",
-    "openSource": true,
-    "website": "https://forum.puppylinux.com/viewtopic.php?t=16064",
-    "download": "https://github.com/rizalmart/puppy-linux-kernel-maker",
-    "docs": "https://github.com/rizalmart/puppy-linux-kernel-maker",
-    "sourceRepository": "https://github.com/rizalmart/puppy-linux-kernel-maker",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-10T22:08:21Z",
-    "discoveryScore": 5,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1449947486",
-    "name": "ShadowRealm-OS",
-    "description": "Debian 13 / Xfce desktop with coordinated themes, integrated desktop tools and an AMD64 live installer. Public beta.",
+    "id": "auto-1431723180",
+    "name": "SeBL4RD-Stable_Craft",
+    "description": "Lasso editing for PhotoCraft with ComfyUI: EDIT/T2I, FLUX.3/2, Krea 2, Qwen Image 2.1, local model manager. Windows.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -260,12 +440,12 @@
     "difficulty": "Intermediate",
     "license": "MIT",
     "openSource": true,
-    "website": "https://shadowrealm-os.sourceforge.io/",
-    "download": "https://github.com/AstraShadowsss/ShadowRealm-OS",
-    "docs": "https://github.com/AstraShadowsss/ShadowRealm-OS",
-    "sourceRepository": "https://github.com/AstraShadowsss/ShadowRealm-OS",
-    "discoveredAt": "2026-11-22T11:36:20.631Z",
-    "lastActivity": "2026-11-22T11:31:33Z",
+    "website": "https://github.com/SeBL4RD/SeBL4RD-Stable_Craft",
+    "download": "https://github.com/SeBL4RD/SeBL4RD-Stable_Craft",
+    "docs": "https://github.com/SeBL4RD/SeBL4RD-Stable_Craft",
+    "sourceRepository": "https://github.com/SeBL4RD/SeBL4RD-Stable_Craft",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T09:36:48Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -294,15 +474,45 @@
     "download": "https://github.com/FreakySneaky787/Simple-OS",
     "docs": "https://github.com/FreakySneaky787/Simple-OS",
     "sourceRepository": "https://github.com/FreakySneaky787/Simple-OS",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-21T23:24:56Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-29T01:03:29Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1466142995",
-    "name": "SimpleOS",
-    "description": "A free, open-source, immutable Linux OS built for older adults and non-technical users. Featuring a calm full-screen launcher, built-in scam and ad guardrails, and PIN-protected caregiver support.",
+    "id": "auto-1456425463",
+    "name": "Sparky-Linux-Windows-Setup-Guide",
+    "description": "Sparky Linux Windows Setup Guide for Windows — Sparky Linux install and dual-boot alongside Windows.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "NOASSERTION",
+    "openSource": true,
+    "website": "https://github.com/BoxerExhibit/Sparky-Linux-Windows-Setup-Guide",
+    "download": "https://github.com/BoxerExhibit/Sparky-Linux-Windows-Setup-Guide",
+    "docs": "https://github.com/BoxerExhibit/Sparky-Linux-Windows-Setup-Guide",
+    "sourceRepository": "https://github.com/BoxerExhibit/Sparky-Linux-Windows-Setup-Guide",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-25T20:25:05Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1437473575",
+    "name": "sprig-linux",
+    "description": "A small Linux distribution for PCs with little memory (16 MB): made for the Tab5 PC's emulated PC",
     "type": "Linux",
     "category": [
       "Linux",
@@ -320,169 +530,19 @@
     "difficulty": "Intermediate",
     "license": "MIT",
     "openSource": true,
-    "website": "https://mt25mb.github.io/SimpleOS/",
-    "download": "https://github.com/MT25MB/SimpleOS",
-    "docs": "https://github.com/MT25MB/SimpleOS",
-    "sourceRepository": "https://github.com/MT25MB/SimpleOS",
-    "discoveredAt": "2026-11-22T11:36:20.632Z",
-    "lastActivity": "2026-11-22T06:24:00Z",
+    "website": "https://yejun.github.io/sprig-linux/",
+    "download": "https://github.com/yejun/sprig-linux",
+    "docs": "https://github.com/yejun/sprig-linux",
+    "sourceRepository": "https://github.com/yejun/sprig-linux",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T08:11:47Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1393256033",
-    "name": "VoidStation",
-    "description": "A Void Linux based Distro for multimedia purposes on TVs and Home Theatres",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://voidstation.de",
-    "download": "https://github.com/Panther92/VoidStation",
-    "docs": "https://github.com/Panther92/VoidStation",
-    "sourceRepository": "https://github.com/Panther92/VoidStation",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-15T17:15:05Z",
-    "discoveryScore": 5,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1425867938",
-    "name": "vyntaris",
-    "description": "A desktop operating system built on Arch Linux, with Hyprland and a Quickshell shell of its own",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://vyntarisos.com",
-    "download": "https://github.com/vyntaris/vyntaris",
-    "docs": "https://github.com/vyntaris/vyntaris",
-    "sourceRepository": "https://github.com/vyntaris/vyntaris",
-    "discoveredAt": "2026-11-22T11:36:20.631Z",
-    "lastActivity": "2026-11-22T11:31:03Z",
-    "discoveryScore": 5,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1458374601",
-    "name": "website",
-    "description": "Linux distribution discovered from public project metadata.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://rayelinux.com",
-    "download": "https://github.com/Raye-Linux/website",
-    "docs": "https://github.com/Raye-Linux/website",
-    "sourceRepository": "https://github.com/Raye-Linux/website",
-    "discoveredAt": "2026-11-22T11:36:20.632Z",
-    "lastActivity": "2026-11-22T08:01:50Z",
-    "discoveryScore": 5,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1425651065",
-    "name": "WormOS",
-    "description": "A read-only Linux OS built from source: snapshots before every change, transactional packages, sandboxes for untrusted code, a firewall and Tor built in.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://github.com/CrimsonMac/WormOS/releases/latest",
-    "download": "https://github.com/CrimsonMac/WormOS",
-    "docs": "https://github.com/CrimsonMac/WormOS",
-    "sourceRepository": "https://github.com/CrimsonMac/WormOS",
-    "discoveredAt": "2026-11-22T11:36:20.632Z",
-    "lastActivity": "2026-11-22T06:04:45Z",
-    "discoveryScore": 5,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1466113444",
-    "name": "WormOS-Amnesia",
-    "description": "WormOS Amnesia: a live system that runs from memory, sends every connection through Tor and forgets everything when it stops.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://github.com/CrimsonMac/WormOS-Amnesia/releases/latest",
-    "download": "https://github.com/CrimsonMac/WormOS-Amnesia",
-    "docs": "https://github.com/CrimsonMac/WormOS-Amnesia",
-    "sourceRepository": "https://github.com/CrimsonMac/WormOS-Amnesia",
-    "discoveredAt": "2026-11-22T11:36:20.632Z",
-    "lastActivity": "2026-11-22T06:13:25Z",
-    "discoveryScore": 5,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1435328870",
-    "name": "zenos",
-    "description": "An open-source desktop OS that protects data by how it works: levelled sealed files, approvals on people's own devices, decisions proven in Lean. Developer Preview.",
+    "id": "auto-1215284260",
+    "name": "tromso",
+    "description": "A BuildStream-based KDE Linux distribution",
     "type": "Linux",
     "category": [
       "Linux",
@@ -500,19 +560,49 @@
     "difficulty": "Intermediate",
     "license": "Apache-2.0",
     "openSource": true,
-    "website": "https://zenos-os.org",
-    "download": "https://github.com/zenos-org/zenos",
-    "docs": "https://github.com/zenos-org/zenos",
-    "sourceRepository": "https://github.com/zenos-org/zenos",
-    "discoveredAt": "2026-11-22T11:36:20.631Z",
-    "lastActivity": "2026-11-22T10:41:58Z",
+    "website": "https://github.com/tuna-os/tromso",
+    "download": "https://github.com/tuna-os/tromso",
+    "docs": "https://github.com/tuna-os/tromso",
+    "sourceRepository": "https://github.com/tuna-os/tromso",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T11:49:23Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1435865333",
-    "name": "zothos-lite",
-    "description": "ZothOS-Lite: RAM-only live Linux build of ZOTHOS with local AI tools. Free and open source.",
+    "id": "auto-1411917218",
+    "name": "vaevictis-os",
+    "description": "Hardened Debian 13 desktop: live ISO, encrypted installer, WireGuard VPN manager. Build tools and docs.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://vaevictisos.org",
+    "download": "https://github.com/vaevictisos/vaevictis-os",
+    "docs": "https://github.com/vaevictisos/vaevictis-os",
+    "sourceRepository": "https://github.com/vaevictisos/vaevictis-os",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T07:27:29Z",
+    "discoveryScore": 5,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1322390698",
+    "name": "wirebus",
+    "description": "WireBus — Open-source energy systems Linux distribution: 30 active modules for solar PV, wind, microgrid OPF, resilience, TIMES-OS modeling, SCADA, and homeowner net metering.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -530,19 +620,19 @@
     "difficulty": "Intermediate",
     "license": "MIT",
     "openSource": true,
-    "website": "https://zothos.nullai.tech",
-    "download": "https://github.com/NullAITech/zothos-lite",
-    "docs": "https://github.com/NullAITech/zothos-lite",
-    "sourceRepository": "https://github.com/NullAITech/zothos-lite",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-11T06:22:04Z",
+    "website": "https://github.com/wirebustech/wirebus",
+    "download": "https://github.com/wirebustech/wirebus",
+    "docs": "https://github.com/wirebustech/wirebus",
+    "sourceRepository": "https://github.com/wirebustech/wirebus",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T11:58:29Z",
     "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1466523223",
-    "name": "CasaOS-Anywhere",
-    "description": "Runs CasaOS on any Linux distribution that can run Docker, including ones CasaOS doesn't officially support. It's a small install script around the dockurr/casa image. Works on amd64 and arm64. Unofficial: not affiliated with IceWhale or dockur",
+    "id": "auto-1385272332",
+    "name": "zoth-os",
+    "description": "ZOTHOS: Debian-based Linux distro for local AI and security work, built by NullAI. Free and open source.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -558,15 +648,15 @@
       "x86_64"
     ],
     "difficulty": "Intermediate",
-    "license": "Unknown",
-    "openSource": false,
-    "website": "https://github.com/wave36762-glitch/CasaOS-Anywhere",
-    "download": "https://github.com/wave36762-glitch/CasaOS-Anywhere",
-    "docs": "https://github.com/wave36762-glitch/CasaOS-Anywhere",
-    "sourceRepository": "https://github.com/wave36762-glitch/CasaOS-Anywhere",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T05:30:21Z",
-    "discoveryScore": 4,
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://nullai.tech",
+    "download": "https://github.com/NullAITech/zoth-os",
+    "docs": "https://github.com/NullAITech/zoth-os",
+    "sourceRepository": "https://github.com/NullAITech/zoth-os",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T08:44:10Z",
+    "discoveryScore": 5,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
@@ -594,8 +684,8 @@
     "download": "https://github.com/korniko98/distro-cve-checker",
     "docs": "https://github.com/korniko98/distro-cve-checker",
     "sourceRepository": "https://github.com/korniko98/distro-cve-checker",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T08:16:55Z",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T10:44:50Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -624,15 +714,15 @@
     "download": "https://github.com/4ngel2769/distro-match",
     "docs": "https://github.com/4ngel2769/distro-match",
     "sourceRepository": "https://github.com/4ngel2769/distro-match",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-19T18:29:26Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-22T14:40:40Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1442946450",
-    "name": "gogasite",
-    "description": "my personal site (social, my pc, usefull resources, win-iso/linux distros, osu! skins, krillion game (ru version))",
+    "id": "auto-1155538969",
+    "name": "distro-picker",
+    "description": "An app that allows you to pick a Linux distribution based on your needs by providing a comprehensive filtering mechanism. Written with the assistance of the Opencode AI agent. Keywords: distro picker, distro chooser, distrochooser, choose a distro, find a distro, distro finder.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -650,19 +740,19 @@
     "difficulty": "Intermediate",
     "license": "Unknown",
     "openSource": false,
-    "website": "https://gogaportwine.online",
-    "download": "https://github.com/gogaport/gogasite",
-    "docs": "https://github.com/gogaport/gogasite",
-    "sourceRepository": "https://github.com/gogaport/gogasite",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-21T22:01:36Z",
+    "website": "https://distro-picker.vercel.app/",
+    "download": "https://github.com/greg-harodnia/distro-picker",
+    "docs": "https://github.com/greg-harodnia/distro-picker",
+    "sourceRepository": "https://github.com/greg-harodnia/distro-picker",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T08:26:11Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-629441723",
-    "name": "Haoshoku",
-    "description": "Haoshoku is a modular, multi-distro Linux setup and configuration toolkit. It automates the installation of essential applications, developer tools, terminal configs, and user environment tweaks for several popular Linux distributions",
+    "id": "auto-1453619730",
+    "name": "Kinetix-OS",
+    "description": "This is a Debian based operating system (a Linux distro).",
     "type": "Linux",
     "category": [
       "Linux",
@@ -680,19 +770,19 @@
     "difficulty": "Intermediate",
     "license": "Unknown",
     "openSource": false,
-    "website": "https://www.npmjs.com/package/haoshoku",
-    "download": "https://github.com/axatbhardwaj/Haoshoku",
-    "docs": "https://github.com/axatbhardwaj/Haoshoku",
-    "sourceRepository": "https://github.com/axatbhardwaj/Haoshoku",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T10:18:54Z",
+    "website": "https://idealnoerazvitie-star.github.io/Kinetix-OS/",
+    "download": "https://github.com/idealnoerazvitie-star/Kinetix-OS",
+    "docs": "https://github.com/idealnoerazvitie-star/Kinetix-OS",
+    "sourceRepository": "https://github.com/idealnoerazvitie-star/Kinetix-OS",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T08:19:57Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
     "id": "auto-1464602808",
     "name": "Kyanite",
-    "description": "Minimal Linux rootfs built on memory-safe Rust components, with a Debian package manager (kpkg). Small, secure, comfortable.",
+    "description": "Minimal Linux system built on memory-safe Rust components, with a Debian package manager (kpkg). Small, secure, comfortable.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -710,19 +800,19 @@
     "difficulty": "Intermediate",
     "license": "Unknown",
     "openSource": false,
-    "website": "https://github.com/StringManolo/Kyanite/releases",
+    "website": "https://stringmanolo.github.io/KyaniteAndroid/",
     "download": "https://github.com/StringManolo/Kyanite",
     "docs": "https://github.com/StringManolo/Kyanite",
     "sourceRepository": "https://github.com/StringManolo/Kyanite",
-    "discoveredAt": "2026-11-22T11:36:20.631Z",
-    "lastActivity": "2026-11-22T10:25:35Z",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T11:59:56Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1453860791",
-    "name": "LilArch",
-    "description": "Repo about my own linux distro.",
+    "id": "auto-1431546631",
+    "name": "lumora",
+    "description": "Linux distro with many features, with a familiar layout",
     "type": "Linux",
     "category": [
       "Linux",
@@ -740,19 +830,19 @@
     "difficulty": "Intermediate",
     "license": "Unknown",
     "openSource": false,
-    "website": "https://iguszdev.github.io/LilArchP/",
-    "download": "https://github.com/iguszdev/LilArch",
-    "docs": "https://github.com/iguszdev/LilArch",
-    "sourceRepository": "https://github.com/iguszdev/LilArch",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-21T23:16:15Z",
+    "website": "https://projectlumora.com/",
+    "download": "https://github.com/AttackVector/lumora",
+    "docs": "https://github.com/AttackVector/lumora",
+    "sourceRepository": "https://github.com/AttackVector/lumora",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T01:01:27Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1353193423",
-    "name": "liquid-os",
-    "description": "A liquid-glass themed Ubuntu 24.04 respin. Full ubuntu-desktop, real installer, built end to end in GitHub Actions with live-build.",
+    "id": "auto-1315009067",
+    "name": "SweetPotatOs",
+    "description": "Arch-based Linux distro built to make potatoes sweet again.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -770,19 +860,19 @@
     "difficulty": "Intermediate",
     "license": "Unknown",
     "openSource": false,
-    "website": "https://github.com/codemastervy/liquid-os/releases/latest",
-    "download": "https://github.com/codemastervy/liquid-os",
-    "docs": "https://github.com/codemastervy/liquid-os",
-    "sourceRepository": "https://github.com/codemastervy/liquid-os",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-13T05:49:50Z",
+    "website": "https://sourceforge.net/projects/sweetpotatos",
+    "download": "https://github.com/visnudeva/SweetPotatOs",
+    "docs": "https://github.com/visnudeva/SweetPotatOs",
+    "sourceRepository": "https://github.com/visnudeva/SweetPotatOs",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T11:57:27Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-999401352",
-    "name": "moonwater",
-    "description": "Moonwater, Linux Distro",
+    "id": "auto-857166825",
+    "name": "TKMM-NX",
+    "description": "Linux distro for running TKMM on the Switch",
     "type": "Linux",
     "category": [
       "Linux",
@@ -800,12 +890,12 @@
     "difficulty": "Intermediate",
     "license": "Unknown",
     "openSource": false,
-    "website": "dawning.dev/moonwater",
-    "download": "https://github.com/dawnlarsson/moonwater",
-    "docs": "https://github.com/dawnlarsson/moonwater",
-    "sourceRepository": "https://github.com/dawnlarsson/moonwater",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-22T11:26:27Z",
+    "website": "https://github.com/TKMM-Team/TKMM-NX",
+    "download": "https://github.com/TKMM-Team/TKMM-NX",
+    "docs": "https://github.com/TKMM-Team/TKMM-NX",
+    "sourceRepository": "https://github.com/TKMM-Team/TKMM-NX",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T02:57:26Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -834,7 +924,7 @@
     "download": "https://github.com/mlmateos/tobixu",
     "docs": "https://github.com/mlmateos/tobixu",
     "sourceRepository": "https://github.com/mlmateos/tobixu",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
     "lastActivity": "2026-11-13T07:09:10Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
@@ -864,8 +954,8 @@
     "download": "https://github.com/1tekno4884-sketch/undertow-studio",
     "docs": "https://github.com/1tekno4884-sketch/undertow-studio",
     "sourceRepository": "https://github.com/1tekno4884-sketch/undertow-studio",
-    "discoveredAt": "2026-11-22T11:36:20.632Z",
-    "lastActivity": "2026-11-22T08:29:36Z",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T09:43:59Z",
     "discoveryScore": 4,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -894,15 +984,45 @@
     "download": "https://github.com/The-LainOS-Project/.github",
     "docs": "https://github.com/The-LainOS-Project/.github",
     "sourceRepository": "https://github.com/The-LainOS-Project/.github",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
     "lastActivity": "2026-11-18T03:35:33Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1465074252",
-    "name": "403OS",
-    "description": "A Linux Distro Based On A Handheld Console.",
+    "id": "auto-1463525203",
+    "name": "34OS",
+    "description": "It's very hyper ultra super mega light-weight OS",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "NOASSERTION",
+    "openSource": true,
+    "website": "https://github.com/nekomimi0128/34OS",
+    "download": "https://github.com/nekomimi0128/34OS",
+    "docs": "https://github.com/nekomimi0128/34OS",
+    "sourceRepository": "https://github.com/nekomimi0128/34OS",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-26T23:48:44Z",
+    "discoveryScore": 3,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1466679497",
+    "name": "AetherOS-linux",
+    "description": "AetherOS — Debian 13 based Linux distribution with XFCE, Gnome, and i3 powered by AetherHub.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -920,19 +1040,19 @@
     "difficulty": "Intermediate",
     "license": "MIT",
     "openSource": true,
-    "website": "https://github.com/HelloSpaghettiBot/403OS",
-    "download": "https://github.com/HelloSpaghettiBot/403OS",
-    "docs": "https://github.com/HelloSpaghettiBot/403OS",
-    "sourceRepository": "https://github.com/HelloSpaghettiBot/403OS",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-22T07:00:15Z",
+    "website": "https://github.com/LineXin/AetherOS-linux",
+    "download": "https://github.com/LineXin/AetherOS-linux",
+    "docs": "https://github.com/LineXin/AetherOS-linux",
+    "sourceRepository": "https://github.com/LineXin/AetherOS-linux",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T11:16:46Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1448345807",
-    "name": "AEGIS-OS",
-    "description": "Aegis OS — liquid-glass Ubuntu desktop: Qt Quick 6 shell on KWin 6 Wayland, live ISO with Calamares. Built on free GitHub runners.",
+    "id": "auto-1089275224",
+    "name": "amber-pm",
+    "description": "Install Spark Store apps on most linux distro",
     "type": "Linux",
     "category": [
       "Linux",
@@ -948,104 +1068,14 @@
       "x86_64"
     ],
     "difficulty": "Intermediate",
-    "license": "MIT",
+    "license": "AGPL-3.0",
     "openSource": true,
-    "website": "https://github.com/abdul-mateen-14/AEGIS-OS",
-    "download": "https://github.com/abdul-mateen-14/AEGIS-OS",
-    "docs": "https://github.com/abdul-mateen-14/AEGIS-OS",
-    "sourceRepository": "https://github.com/abdul-mateen-14/AEGIS-OS",
-    "discoveredAt": "2026-11-22T11:36:20.631Z",
-    "lastActivity": "2026-11-22T10:52:57Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1448396331",
-    "name": "amazon-linux-distroless",
-    "description": "Distroless-like OCI runtime images built from Amazon Linux 2023, developed issue-first.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "Apache-2.0",
-    "openSource": true,
-    "website": "https://github.com/rambow-cloud/amazon-linux-distroless",
-    "download": "https://github.com/rambow-cloud/amazon-linux-distroless",
-    "docs": "https://github.com/rambow-cloud/amazon-linux-distroless",
-    "sourceRepository": "https://github.com/rambow-cloud/amazon-linux-distroless",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-21T20:32:22Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1464786609",
-    "name": "arctiva",
-    "description": "Arctiva is a user-friendly Linux distribution based on Arch Linux, combining official Arch repositories, AUR and Flatpak with a Windows-inspired desktop, graphical installer, app store, system updates and seamless gaming and Windows application compatibility.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://github.com/catlinux/arctiva",
-    "download": "https://github.com/catlinux/arctiva",
-    "docs": "https://github.com/catlinux/arctiva",
-    "sourceRepository": "https://github.com/catlinux/arctiva",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T05:37:24Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1466041590",
-    "name": "arctiva-web",
-    "description": "Website for Arctiva, an Arch-based Linux distribution with KDE Plasma: home, snapshots, profiles, downloads and changelog. Static, bilingual (English and Spanish) and custom designed.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://github.com/catlinux/arctiva-web",
-    "download": "https://github.com/catlinux/arctiva-web",
-    "docs": "https://github.com/catlinux/arctiva-web",
-    "sourceRepository": "https://github.com/catlinux/arctiva-web",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T07:41:57Z",
+    "website": "https://github.com/spark-store-project/amber-pm",
+    "download": "https://github.com/spark-store-project/amber-pm",
+    "docs": "https://github.com/spark-store-project/amber-pm",
+    "sourceRepository": "https://github.com/spark-store-project/amber-pm",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T05:01:04Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -1074,15 +1104,45 @@
     "download": "https://github.com/jeffreysama/avalos",
     "docs": "https://github.com/jeffreysama/avalos",
     "sourceRepository": "https://github.com/jeffreysama/avalos",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-22T05:41:29Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-27T17:29:59Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1353726535",
-    "name": "Berg_Linux",
-    "description": "BergOS is a modern, lightweight, Arch‑based operating system designed to provide a clean, reliable, and customizable KDE Plasma 6 desktop out of the box. It focuses on stability, simplicity, modularity, and a streamlined installation experience powered by Calamares.",
+    "id": "auto-1474033190",
+    "name": "BayouOS",
+    "description": "A custom Arch-based Linux distro on Bedrock Linux with a native Debian stratum, KDE Plasma, and one image for desktop and handheld gaming.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "NOASSERTION",
+    "openSource": true,
+    "website": "https://github.com/ouijabored66/BayouOS",
+    "download": "https://github.com/ouijabored66/BayouOS",
+    "docs": "https://github.com/ouijabored66/BayouOS",
+    "sourceRepository": "https://github.com/ouijabored66/BayouOS",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T04:56:40Z",
+    "discoveryScore": 3,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-933662896",
+    "name": "cberg-home-nextgen",
+    "description": "My Kubernetes cluster is deployed on Talos Linux running on 3x Intel NUC14 Pro systems. This provides an immutable, secure, and minimal Linux distribution specifically designed for Kubernetes. The cluster uses a hyper-converged architecture where all nodes serve as both control plane and worker nodes.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -1100,12 +1160,102 @@
     "difficulty": "Intermediate",
     "license": "MIT",
     "openSource": true,
-    "website": "https://github.com/astulfonimatteo-hue/Berg_Linux",
-    "download": "https://github.com/astulfonimatteo-hue/Berg_Linux",
-    "docs": "https://github.com/astulfonimatteo-hue/Berg_Linux",
-    "sourceRepository": "https://github.com/astulfonimatteo-hue/Berg_Linux",
-    "discoveredAt": "2026-11-22T11:36:20.632Z",
-    "lastActivity": "2026-11-22T09:08:23Z",
+    "website": "https://github.com/nachtschatt3n/cberg-home-nextgen",
+    "download": "https://github.com/nachtschatt3n/cberg-home-nextgen",
+    "docs": "https://github.com/nachtschatt3n/cberg-home-nextgen",
+    "sourceRepository": "https://github.com/nachtschatt3n/cberg-home-nextgen",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T08:33:15Z",
+    "discoveryScore": 3,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1363436547",
+    "name": "darknode-os",
+    "description": "Darknode OS — Debian/Ubuntu/Kali-based security workstation image builder with the Darknode platform and a custom desktop; full edition ships 80+ tools. Build with ./build.sh or grab a pre-built image from Releases.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "NOASSERTION",
+    "openSource": true,
+    "website": "https://github.com/Darknode-Official/darknode-os",
+    "download": "https://github.com/Darknode-Official/darknode-os",
+    "docs": "https://github.com/Darknode-Official/darknode-os",
+    "sourceRepository": "https://github.com/Darknode-Official/darknode-os",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-23T00:08:47Z",
+    "discoveryScore": 3,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1476437895",
+    "name": "dawn",
+    "description": "A Linux desktop for people who just want a computer that works. NixOS + KDE Plasma, no terminal needed.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://github.com/shh-k/dawn",
+    "download": "https://github.com/shh-k/dawn",
+    "docs": "https://github.com/shh-k/dawn",
+    "sourceRepository": "https://github.com/shh-k/dawn",
+    "discoveredAt": "2026-11-29T12:06:37.831Z",
+    "lastActivity": "2026-11-29T09:06:08Z",
+    "discoveryScore": 3,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1461122647",
+    "name": "defect-resolution",
+    "description": "Identify the specific version or commit in which a bug in an open-source software package was resolved. Support extends to a wide range of mainstream Linux distributions—including CentOS, Ubuntu, openEuler, AnolisOS, UOS, and KylinOS—covering both desktop and server environments.",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://github.com/yanyan2015/defect-resolution",
+    "download": "https://github.com/yanyan2015/defect-resolution",
+    "docs": "https://github.com/yanyan2015/defect-resolution",
+    "sourceRepository": "https://github.com/yanyan2015/defect-resolution",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T09:03:50Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -1134,8 +1284,8 @@
     "download": "https://github.com/dmitrax/dimarch",
     "docs": "https://github.com/dmitrax/dimarch",
     "sourceRepository": "https://github.com/dmitrax/dimarch",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
-    "lastActivity": "2026-11-15T19:35:59Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-22T22:19:05Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
@@ -1164,15 +1314,45 @@
     "download": "https://github.com/sougata-nayak/dot-os",
     "docs": "https://github.com/sougata-nayak/dot-os",
     "sourceRepository": "https://github.com/sougata-nayak/dot-os",
-    "discoveredAt": "2026-11-22T11:36:21.579Z",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
     "lastActivity": "2026-11-18T20:06:31Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-384943731",
-    "name": "dotfiles",
-    "description": "My dotfiles for linux distros (currently arch linux and void linux)",
+    "id": "auto-1450907845",
+    "name": "Emunix",
+    "description": "Emulation Linux distribution",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://github.com/bpstuder/Emunix",
+    "download": "https://github.com/bpstuder/Emunix",
+    "docs": "https://github.com/bpstuder/Emunix",
+    "sourceRepository": "https://github.com/bpstuder/Emunix",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T11:51:15Z",
+    "discoveryScore": 3,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1300415436",
+    "name": "Eselanix",
+    "description": "NixOS-based Linux distribution",
     "type": "Linux",
     "category": [
       "Linux",
@@ -1190,19 +1370,49 @@
     "difficulty": "Intermediate",
     "license": "GPL-3.0",
     "openSource": true,
-    "website": "https://github.com/RononDex/dotfiles",
-    "download": "https://github.com/RononDex/dotfiles",
-    "docs": "https://github.com/RononDex/dotfiles",
-    "sourceRepository": "https://github.com/RononDex/dotfiles",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-21T22:56:10Z",
+    "website": "https://github.com/its-selan/Eselanix",
+    "download": "https://github.com/its-selan/Eselanix",
+    "docs": "https://github.com/its-selan/Eselanix",
+    "sourceRepository": "https://github.com/its-selan/Eselanix",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T11:11:50Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1465059977",
-    "name": "git2pkg",
-    "description": "Isolated package builder from Git repositories for Linux distributions",
+    "id": "auto-1476347132",
+    "name": "flatstore",
+    "description": "Fast and lightweight Flatpak application store and manager for all Linux Distribution",
+    "type": "Linux",
+    "category": [
+      "Linux",
+      "Discovery Candidate"
+    ],
+    "useCases": [
+      "Linux"
+    ],
+    "base": "Unknown",
+    "desktop": "Unknown",
+    "packageManager": "Unknown",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-2.0",
+    "openSource": true,
+    "website": "https://github.com/whilnew/flatstore",
+    "download": "https://github.com/whilnew/flatstore",
+    "docs": "https://github.com/whilnew/flatstore",
+    "sourceRepository": "https://github.com/whilnew/flatstore",
+    "discoveredAt": "2026-11-29T12:06:39.806Z",
+    "lastActivity": "2026-11-29T12:05:40Z",
+    "discoveryScore": 3,
+    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
+  },
+  {
+    "id": "auto-1476150542",
+    "name": "Free-Void-Linux",
+    "description": "a experimental linux distro based on void linux",
     "type": "Linux",
     "category": [
       "Linux",
@@ -1220,19 +1430,19 @@
     "difficulty": "Intermediate",
     "license": "GPL-3.0",
     "openSource": true,
-    "website": "https://github.com/hyalcin70/git2pkg",
-    "download": "https://github.com/hyalcin70/git2pkg",
-    "docs": "https://github.com/hyalcin70/git2pkg",
-    "sourceRepository": "https://github.com/hyalcin70/git2pkg",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T10:16:33Z",
+    "website": "https://github.com/FreeVoid-linux/Free-Void-Linux",
+    "download": "https://github.com/FreeVoid-linux/Free-Void-Linux",
+    "docs": "https://github.com/FreeVoid-linux/Free-Void-Linux",
+    "sourceRepository": "https://github.com/FreeVoid-linux/Free-Void-Linux",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T11:38:29Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1467466808",
-    "name": "Gitforge",
-    "description": "Gitforge is an open-source Git desktop client for Linux, written in Rust. It gives you a clean visual interface for everyday Git work, including staging, committing, branching, diffs and history, without needing a paid tool or the command line. Built on libgit2 and iced, it aims to be lightweight, fast and native on Ubuntu and Linux distributions.",
+    "id": "auto-1291481877",
+    "name": "GTA-VI-OS",
+    "description": "GTA-VI-OS (Vice OS) — Open-source GTA VI Operating System (Linux ISO) based on Debian 12 with 6.12 LTS kernel, VS Code & 425+ tools.",
     "type": "Linux",
     "category": [
       "Linux",
@@ -1248,21 +1458,21 @@
       "x86_64"
     ],
     "difficulty": "Intermediate",
-    "license": "MIT",
+    "license": "GPL-2.0",
     "openSource": true,
-    "website": "https://github.com/omprince/Gitforge",
-    "download": "https://github.com/omprince/Gitforge",
-    "docs": "https://github.com/omprince/Gitforge",
-    "sourceRepository": "https://github.com/omprince/Gitforge",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T11:00:20Z",
+    "website": "https://github.com/SepuhScript99/GTA-VI-OS",
+    "download": "https://github.com/SepuhScript99/GTA-VI-OS",
+    "docs": "https://github.com/SepuhScript99/GTA-VI-OS",
+    "sourceRepository": "https://github.com/SepuhScript99/GTA-VI-OS",
+    "discoveredAt": "2026-11-29T12:06:38.818Z",
+    "lastActivity": "2026-11-28T13:31:06Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   },
   {
-    "id": "auto-1466784019",
-    "name": "kindle-linux",
-    "description": "An alpine based linux distro for Kindle Basic 7th Generation",
+    "id": "auto-1377697674",
+    "name": "iprps-linux-distro",
+    "description": "The IPRPS linux distro and apps",
     "type": "Linux",
     "category": [
       "Linux",
@@ -1278,224 +1488,14 @@
       "x86_64"
     ],
     "difficulty": "Intermediate",
-    "license": "GPL-3.0",
+    "license": "GPL-2.0",
     "openSource": true,
-    "website": "https://github.com/DesDoIt/kindle-linux",
-    "download": "https://github.com/DesDoIt/kindle-linux",
-    "docs": "https://github.com/DesDoIt/kindle-linux",
-    "sourceRepository": "https://github.com/DesDoIt/kindle-linux",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-22T09:19:40Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1465260317",
-    "name": "KoinV",
-    "description": "KoinV (koinós + V) is a modern riscv64 Linux distribution built on Debian 13 (\"Trixie\"), designed around a shared foundation for maximum RISC-V board and Device Tree compatibility.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "MIT",
-    "openSource": true,
-    "website": "https://github.com/agile611/KoinV",
-    "download": "https://github.com/agile611/KoinV",
-    "docs": "https://github.com/agile611/KoinV",
-    "sourceRepository": "https://github.com/agile611/KoinV",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T08:03:54Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1271260951",
-    "name": "krytis",
-    "description": "Immutable bootc desktop OS image built with BuildStream on Freedesktop SDK: niri, noctalia, greetd, composefs",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "MIT",
-    "openSource": true,
-    "website": "https://github.com/starlit-os/krytis",
-    "download": "https://github.com/starlit-os/krytis",
-    "docs": "https://github.com/starlit-os/krytis",
-    "sourceRepository": "https://github.com/starlit-os/krytis",
-    "discoveredAt": "2026-11-22T11:36:20.631Z",
-    "lastActivity": "2026-11-22T09:32:14Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1412521367",
-    "name": "Labyrinth_OS",
-    "description": "Privacy-focused Arch Linux distribution optimized for gaming, content creation, CAD, and everyday computing. Built on CachyOS.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "MPL-2.0",
-    "openSource": true,
-    "website": "https://github.com/Artifex-Technologies/Labyrinth_OS",
-    "download": "https://github.com/Artifex-Technologies/Labyrinth_OS",
-    "docs": "https://github.com/Artifex-Technologies/Labyrinth_OS",
-    "sourceRepository": "https://github.com/Artifex-Technologies/Labyrinth_OS",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T08:02:50Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1159649221",
-    "name": "lan-ipxe",
-    "description": "A personal homelab network-boot environment: iPXE menu generation for live-booting Linux distros over the LAN, a custom Arch Linux live image, a Windows 11 iSCSI-boot image builder, idempotent workstation setup scripts, and Mellanox NIC firmware tooling.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "MIT",
-    "openSource": true,
-    "website": "https://github.com/jm2/lan-ipxe",
-    "download": "https://github.com/jm2/lan-ipxe",
-    "docs": "https://github.com/jm2/lan-ipxe",
-    "sourceRepository": "https://github.com/jm2/lan-ipxe",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-22T03:48:52Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1461413661",
-    "name": "light-os",
-    "description": "a tiny lightweight linux distribution powered by the linux kernel and busybox. minimal, simple, and designed to use as little space as possible",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "MIT",
-    "openSource": true,
-    "website": "https://github.com/meandmyfriends682-rgb/light-os",
-    "download": "https://github.com/meandmyfriends682-rgb/light-os",
-    "docs": "https://github.com/meandmyfriends682-rgb/light-os",
-    "sourceRepository": "https://github.com/meandmyfriends682-rgb/light-os",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T07:55:21Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-1414764828",
-    "name": "linuxlive",
-    "description": "Build your own live Linux distro from a short spec file: Ubuntu or Fedora, GNOME, KDE or Cinnamon, Flatpak apps and branding, boot-tested in QEMU.",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "GPL-3.0",
-    "openSource": true,
-    "website": "https://github.com/Eric-Ness/linuxlive",
-    "download": "https://github.com/Eric-Ness/linuxlive",
-    "docs": "https://github.com/Eric-Ness/linuxlive",
-    "sourceRepository": "https://github.com/Eric-Ness/linuxlive",
-    "discoveredAt": "2026-11-22T11:36:23.468Z",
-    "lastActivity": "2026-11-21T21:29:46Z",
-    "discoveryScore": 3,
-    "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
-  },
-  {
-    "id": "auto-807879125",
-    "name": "loongshot",
-    "description": "collective of scripts to maintain Arch Linux for Loong64 (so-called Loong Arch Linux) distribution",
-    "type": "Linux",
-    "category": [
-      "Linux",
-      "Discovery Candidate"
-    ],
-    "useCases": [
-      "Linux"
-    ],
-    "base": "Unknown",
-    "desktop": "Unknown",
-    "packageManager": "Unknown",
-    "architecture": [
-      "x86_64"
-    ],
-    "difficulty": "Intermediate",
-    "license": "BSD-3-Clause",
-    "openSource": true,
-    "website": "https://github.com/lcpu-club/loongshot",
-    "download": "https://github.com/lcpu-club/loongshot",
-    "docs": "https://github.com/lcpu-club/loongshot",
-    "sourceRepository": "https://github.com/lcpu-club/loongshot",
-    "discoveredAt": "2026-11-22T11:36:22.562Z",
-    "lastActivity": "2026-11-22T08:21:19Z",
+    "website": "https://github.com/chiitascaran-collab/iprps-linux-distro",
+    "download": "https://github.com/chiitascaran-collab/iprps-linux-distro",
+    "docs": "https://github.com/chiitascaran-collab/iprps-linux-distro",
+    "sourceRepository": "https://github.com/chiitascaran-collab/iprps-linux-distro",
+    "discoveredAt": "2026-11-29T12:06:40.773Z",
+    "lastActivity": "2026-11-29T10:27:19Z",
     "discoveryScore": 3,
     "discoveryNote": "Automatically discovered. Metadata is not a substitute for manual verification."
   }
