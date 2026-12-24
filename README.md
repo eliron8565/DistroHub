@@ -22,7 +22,7 @@ Setup of the AI features: see [SETUP.md](SETUP.md).
 
 - `js/config.js` holds the Supabase *publishable* key, which is public by design. Never put a secret or `service_role` key in any file here.
 - User data is protected by Supabase Row Level Security (RLS), so every table must have it enabled.
-- A Content-Security-Policy blocks scripts that are not part of the site. Inline handlers such as `onclick="..."` do not run; use `data-act` or `addEventListener`.
+- A Content-Security-Policy blocks scripts that are not part of the site. The Supabase library is locked to one exact version by an integrity hash. Inline handlers such as `onclick="..."` do not run; use `data-act` or `addEventListener`.
 - If you edit the inline script in `index.html`, update its `sha256-` value in the policy.
 
 ## Tests
