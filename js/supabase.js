@@ -99,24 +99,24 @@
     return data?.user || null;
   }
 
-  async function saveFavorite(systemId, name, type) {
+  async function saveFavorite(systemId) {
     const sb = await loadClient(); const user = await currentUser();
     if (!sb || !user) return { ok:false, reason:'auth' };
-    const { error } = await sb.from('user_favorites').upsert({ user_id:user.id, system_id:systemId, name, type }, { onConflict:'user_id,system_id' });
+    const { error } = await sb.from('user_favorites').upsert({ user_id:user.id, distro_id:systemId }, { onConflict:'user_id,distro_id', ignoreDuplicates:true });
     return { ok:!error, error };
   }
 
   async function removeFavorite(systemId) {
     const sb = await loadClient(); const user = await currentUser();
     if (!sb || !user) return { ok:false, reason:'auth' };
-    const { error } = await sb.from('user_favorites').delete().eq('user_id', user.id).eq('system_id', systemId);
+    const { error } = await sb.from('user_favorites').delete().eq('user_id', user.id).eq('distro_id', systemId);
     return { ok:!error, error };
   }
 
-  async function recordHistory(systemId, name, type) {
+  async function recordHistory(systemId) {
     const sb = await loadClient(); const user = await currentUser();
     if (!sb || !user) return { ok:false, reason:'auth' };
-    const { error } = await sb.from('user_history').insert({ user_id:user.id, system_id:systemId, name, type });
+    const { error } = await sb.from('user_history').insert({ user_id:user.id, distro_id:systemId, action:'view' });
     return { ok:!error, error };
   }
 
