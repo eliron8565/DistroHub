@@ -324,3 +324,5 @@ button.oslab-badge{border-color:var(--line)}
 /* English catalog text inside a right-to-left page keeps its own direction and sits under its label */
 [dir=rtl] :is(.system-card p,.game-card p,.modal-system p,.requirements-note,.boot-pane p,.boot-pane dd,.card-meta span,.detail-grid strong,.req-item strong,.compare-head>*,.compare-row>*){unicode-bidi:plaintext;text-align:right}
 @media(max-width:620px){.hero-metrics{display:block}.boot-pane p{margin-top:84px}}
+.auth-links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;margin-top:8px}
+.auth-notice{padding:12px;border:1px solid var(--line2);border-radius:8px;font-size:14px}

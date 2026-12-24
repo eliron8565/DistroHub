@@ -80,7 +80,7 @@ class DistroHubApp {
         else this.openAuth();
       } else this.openAuth();
     });
-    this.on('loginFromFav','click',()=>this.openAuth());this.on('authSwitch','click',()=>this.switchAuth());this.on('authForm','submit',e=>this.authSubmit(e));
+    this.on('loginFromFav','click',()=>this.openAuth());this.on('authSwitch','click',()=>this.switchAuth());this.on('authForgot','click',()=>this.setAuthMode('reset'));this.bindRecovery();this.on('authForm','submit',e=>this.authSubmit(e));
     this.on('mobileNav','click',()=>document.querySelector('.main-nav')?.classList.toggle('open'));
     document.querySelectorAll('.game-chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.game-chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');this.renderGaming(b.dataset.gameFilter)}));
     document.querySelectorAll('.family-card').forEach(a=>a.addEventListener('click',e=>{if(a.dataset.family){e.preventDefault();location.hash='explore?type='+encodeURIComponent(a.dataset.family)}}));
@@ -147,8 +147,62 @@ class DistroHubApp {
   setUser(user){this.user=user;this.setText('accountLabel',user?(user.email?.split('@')[0]||'Account'):'Sign in');if(user)this.toast('Signed in. Favorites now sync across your devices.')}
   openAuth(){document.getElementById('authModal')?.classList.add('show')}
   closeAuth(){document.getElementById('authModal')?.classList.remove('show')}
-  switchAuth(){this.authMode=this.authMode==='login'?'signup':'login';this.setText('authTitle',this.authMode==='login'?'Welcome back':'Create your OSPulse account');this.setText('authSubtitle',this.authMode==='login'?'Sign in to sync your favorites and history.':'Save favorites and history across devices.');this.setText('authSubmit',this.authMode==='login'?'Sign in':'Create account');this.setText('authSwitch',this.authMode==='login'?'Create an account':'Already have an account? Sign in');document.getElementById('usernameField')?.classList.toggle('hidden',this.authMode==='login')}
-  async authSubmit(e){e.preventDefault();try{const sb=await DistroHubSupabase.loadClient();if(!sb)return this.toast('Add the Supabase Publishable Key to js/config.js first.');const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value,username=document.getElementById('authUsername')?.value.trim()||'';const result=this.authMode==='login'?await sb.auth.signInWithPassword({email,password}):await sb.auth.signUp({email,password,options:{data:{username},emailRedirectTo:location.origin+location.pathname}});if(result.error)return this.toast(result.error.message);this.closeAuth();this.toast(this.authMode==='login'?'Signed in':'Account created. Check your email if verification is required.')}catch(err){this.toast('Authentication is temporarily unavailable.')}}
+  /* One form, four modes: login, signup, reset (ask for an email link) and update (choose a new password). */
+  setAuthMode(mode){
+    this.authMode=mode;
+    const t={
+      login:['Welcome back','Sign in to sync your favorites and history.','Sign in','Create an account'],
+      signup:['Create your OSPulse account','Save favorites and history across devices.','Create account','Already have an account? Sign in'],
+      reset:['Reset your password','Enter your email and we will send you a link to choose a new password.','Send link','Back to sign in'],
+      update:['Choose a new password','At least 8 characters.','Save password','']
+    }[mode];
+    this.setText('authTitle',t[0]);this.setText('authSubtitle',t[1]);this.setText('authSubmit',t[2]);this.setText('authSwitch',t[3]);
+    const show=(id,on)=>document.getElementById(id)?.classList.toggle('hidden',!on);
+    const email=document.getElementById('authEmail'),password=document.getElementById('authPassword');
+    show('emailField',mode!=='update');show('passwordField',mode!=='reset');show('usernameField',mode==='signup');
+    show('rememberDeviceRow',mode==='login'||mode==='signup');show('authForgot',mode==='login');show('authSwitch',mode!=='update');
+    email.required=mode!=='update';password.required=mode!=='reset';password.value='';
+    password.autocomplete=mode==='login'?'current-password':'new-password';
+    this.authNotice('');
+  }
+  authNotice(text){const el=document.getElementById('authNotice');if(el){el.textContent=text;el.classList.toggle('hidden',!text)}}
+  switchAuth(){this.setAuthMode(this.authMode==='login'?'signup':'login')}
+  /* The link in the email returns here. Supabase signs the visitor in and reports PASSWORD_RECOVERY. */
+  bindRecovery(){
+    window.addEventListener('osPulseAuthChanged',e=>{if(e.detail?.event==='PASSWORD_RECOVERY'){this.setAuthMode('update');this.openAuth()}});
+    if(/(^#|&)error_code=/.test(location.hash)){
+      history.replaceState(null,'',location.pathname+'#home');
+      this.setAuthMode('reset');this.openAuth();this.authNotice('This link has expired or was already used. Ask for a new one.');
+    }
+  }
+  async authSubmit(e){
+    e.preventDefault();
+    const button=document.getElementById('authSubmit');if(button.disabled)return;
+    button.disabled=true;this.authNotice('');
+    try{
+      const sb=await DistroHubSupabase.loadClient();
+      if(!sb)return this.authNotice('Signing in is not available right now. Try again later.');
+      const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value,username=document.getElementById('authUsername')?.value.trim()||'';
+      const redirect=location.origin+location.pathname;
+      if(this.authMode==='reset'){
+        const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo:redirect});
+        if(error)return this.authNotice(error.status===429?'Too many emails were sent. Wait an hour and try again.':'The email could not be sent. Try again later.');
+        // Same answer whether or not the account exists, so nobody can test which emails are registered.
+        return this.authNotice('If this email has an account, a link is on its way. Check your spam folder too.');
+      }
+      if(this.authMode==='update'){
+        const {error}=await sb.auth.updateUser({password});
+        if(error)return this.authNotice(error.message);
+        await sb.auth.signOut({scope:'others'}).catch(()=>{}); // a stolen session ends with the old password
+        this.closeAuth();this.setAuthMode('login');return this.toast('Password changed. You are signed in.');
+      }
+      const result=this.authMode==='login'?await sb.auth.signInWithPassword({email,password}):await sb.auth.signUp({email,password,options:{data:{username},emailRedirectTo:redirect}});
+      if(result.error)return this.authNotice(result.error.code==='invalid_credentials'?'Wrong email or password.':result.error.message);
+      const created=this.authMode==='signup';
+      this.closeAuth();this.toast(created?'Account created. Check your email if verification is required.':'Signed in');
+    }catch{this.authNotice('Signing in is not available right now. Try again later.')}
+    finally{button.disabled=false}
+  }
   async signOut(){try{const sb=await DistroHubSupabase.loadClient();if(sb)await sb.auth.signOut()}catch{}this.setUser(null);this.toast('Signed out.')}
   toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('dh:theme',document.body.classList.contains('light')?'light':'dark')}
   updateStats(){this.setText('favoriteCount',this.favorites.size);this.setText('historyCount',this.history.length);this.setText('comparisonCount',this.comparisons.length)}
