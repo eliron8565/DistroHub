@@ -16,9 +16,10 @@ class DistroHubApp {
   }
   async loadData(){
     try{
-      const [linux,extra,gaming,open,ai]=await Promise.all([
+      const [linux,extra,gaming,open,ai,more,more2]=await Promise.all([
         this.getJson('data/distros.json'),this.getJson('data/extra-distros.json'),this.getJson('data/gaming-os.json'),this.getJson('data/operating-systems.json'),
-        this.getJson('data/ai-distros.json').catch(()=>[])
+        this.getJson('data/ai-distros.json').catch(()=>[]),
+        this.getJson('data/linux-expansion.json').catch(()=>[]),this.getJson('data/linux-expansion-2.json').catch(()=>[])
       ]);
       const map=new Map();
       const noGitHubLinux = s => {
@@ -27,7 +28,9 @@ class DistroHubApp {
       };
       [...linux,...extra,...ai].filter(noGitHubLinux).map(x=>this.normalize(x,'Linux')).filter(Boolean).forEach(x=>map.set(x.name,x));
       open.map(x=>this.normalize(x)).filter(Boolean).forEach(x=>{if(!map.has(x.name))map.set(x.name,x)});
-      this.systems=[...map.values()];
+      const known=new Set([...map.keys()].map(n=>n.toLowerCase()));
+      [...more,...more2].filter(noGitHubLinux).map(x=>this.normalize(x,'Linux')).filter(Boolean).forEach(x=>{const k=x.name.toLowerCase();if(!known.has(k)){known.add(k);map.set(x.name,x)}});
+      this.systems=[...map.values()];this.loaded=true; // other modules add their entries only after this
       this.gaming=gaming.map(x=>this.normalize(x,'Gaming')).filter(Boolean);
       this.filtered=[...this.systems];
       this.setText('statTotal',`${this.systems.length}`);this.setText('gamingCount',this.gaming.length);

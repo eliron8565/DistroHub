@@ -54,7 +54,7 @@
   };
 
   const loadSupportModules = () => {
-    ['js/feature-pack.js?v=boot-1','js/oslab-random.js?v=boot-1','js/logo-resilience.js','js/linux-expansion.js','js/site-health.js']
+    ['js/feature-pack.js?v=boot-1','js/oslab-random.js?v=boot-1','js/logo-resilience.js','js/site-health.js']
       .forEach(loadOnce);
   };
 
