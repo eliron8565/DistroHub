@@ -27,12 +27,13 @@ begin
 
   insert into public.advisor_quota as q values ('d:' || p_visitor, v_day, 1)
     on conflict (bucket, window_start) do update set hits = q.hits + 1 returning hits into v_hits;
-  if v_hits > 40 then return 'day'; end if;
+  if v_hits > 15 then return 'day'; end if;
 
-  -- Ceiling for the whole site, so nobody can run up a bill.
+  -- Ceiling for the whole site. OpenRouter's free quota is 50 requests a day and the bot uses up to 10.
+  -- With 1,000 a day (after buying $10 of credit) this can be raised to about 900.
   insert into public.advisor_quota as q values ('site', v_day, 1)
     on conflict (bucket, window_start) do update set hits = q.hits + 1 returning hits into v_hits;
-  if v_hits > 500 then return 'site'; end if;
+  if v_hits > 40 then return 'site'; end if;
 
   if random() < 0.02 then
     delete from public.advisor_quota where window_start < now() - interval '2 days';

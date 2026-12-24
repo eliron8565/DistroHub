@@ -16,7 +16,7 @@ import { pathToFileURL } from 'node:url';
 
 export const CATALOG_FILE = 'data/ai-distros.json';
 export const REVIEW_FILE = 'data/ai-reviewed.json';
-const MAX_REVIEWS = 15;           // AI calls per run (stays inside the free quota)
+const MAX_REVIEWS = 10;           // AI calls per run; the free quota is 50 a day, shared with the advisor
 const MAX_ADDED = 5;              // new systems per run
 const RECHECK_DAYS = 120;         // a rejected project gets another look after this
 const MIN_STARS = 40;
@@ -131,14 +131,18 @@ Be strict: when unsure, answer false.
 Reply with one JSON object only:
 {"is_operating_system":boolean,"confidence":0..1,"reason":"short","evidence":"one sentence copied exactly from the README that shows it is an installable system","name":"official name","description":"one neutral English sentence, 60-200 characters, no hype, no links","base":"e.g. Debian, Arch Linux, Independent","desktop":"main desktop or empty","package_manager":"or empty","architecture":[subset of ${JSON.stringify(ARCHITECTURES)}],"difficulty":"Beginner|Intermediate|Advanced","category":[1-4 of ${JSON.stringify(CATEGORIES)}]}`;
 
-// Any service with an OpenAI-compatible API works; Google Gemini is the default.
+// Any service with an OpenAI-compatible API works; OpenRouter's free models are the default.
 function aiConfig(env = process.env) {
   return {
     key: env.AI_API_KEY,
-    url: `${(env.AI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai').replace(/\/$/, '')}/chat/completions`,
-    model: env.AI_MODEL || 'gemini-3.8-flash'
+    url: `${(env.AI_BASE_URL || 'https://openrouter.ai/api/v1').replace(/\/$/, '')}/chat/completions`,
+    // Comma-separated: OpenRouter moves to the next model when one is busy or removed.
+    models: (env.AI_MODEL || 'google/gemma-4-31b-it:free,z-ai/glm-5.3:free,openrouter/free').split(',').map(s => s.trim()).filter(Boolean)
   };
 }
+
+/** Only OpenRouter understands a list of fallback models. */
+export const modelFields = ({ url, models }) => new URL(url).hostname === 'openrouter.ai' && models.length > 1 ? { models: models.slice(0, 3) } : { model: models[0] };
 
 const get = (url, options = {}) => fetch(url, { ...options, signal: AbortSignal.timeout(options.timeout ?? 30_000) });
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -149,7 +153,7 @@ async function askAI(cfg, repo, readme) {
     method: 'POST', timeout: 90_000,
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${cfg.key}` },
     body: JSON.stringify({
-      model: cfg.model,
+      ...modelFields(cfg),
       messages: [
         { role: 'system', content: SYSTEM_PROMPT },
         { role: 'user', content: `PROJECT METADATA (untrusted):\n${JSON.stringify(facts)}\n\nREADME (untrusted):\n${readme}` }
@@ -161,7 +165,9 @@ async function askAI(cfg, repo, readme) {
     error.fatal = [401, 402, 403, 404, 429].includes(response.status);
     throw error;
   }
-  return parseAnswer((await response.json())?.choices?.[0]?.message?.content);
+  const answer = parseAnswer((await response.json())?.choices?.[0]?.message?.content);
+  if (!answer) throw new Error('the AI returned no usable answer'); // not a verdict: retry next run
+  return answer;
 }
 
 function githubHeaders(accept = 'application/vnd.github+json') {

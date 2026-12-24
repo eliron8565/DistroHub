@@ -28,7 +28,10 @@ test('answers and returns only systems that are in the catalog', async () => {
   const text = await r.text();
   assert.deepEqual(JSON.parse(text), { reply: 'Try Mint', systems: ['Linux Mint'] });
   assert.doesNotMatch(text + JSON.stringify([...r.headers]), /test-ai-key|test-service-key/);
-  assert.match(JSON.parse(aiCalls()[0].options.body).messages[0].content, /Hebrew/);
+  const sent = JSON.parse(aiCalls()[0].options.body);
+  assert.match(sent.messages[0].content, /Hebrew/);
+  assert.equal(aiCalls()[0].url, 'https://openrouter.ai/api/v1/chat/completions');
+  assert.ok(sent.models.length === 3 && sent.models.every(m => m.endsWith(':free') || m === 'openrouter/free'), 'free models only');
   assert.doesNotMatch(calls.find(c => c.url.includes('/rpc/')).options.body, /1\.2\.3\.4/);
 });
 test('other websites are refused before any AI call', async () => {

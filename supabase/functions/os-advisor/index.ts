@@ -128,12 +128,15 @@ export async function handler(req: Request): Promise<Response> {
     if (!cat.text) return send(503, { error: 'unavailable' });
     const lang = String((body as { lang?: unknown }).lang || '');
     const language = Object.hasOwn(LANGUAGES, lang) ? LANGUAGES[lang] : 'English';
-    const base = (env('AI_BASE_URL') || 'https://generativelanguage.googleapis.com/v1beta/openai').replace(/\/$/, '');
+    const base = (env('AI_BASE_URL') || 'https://openrouter.ai/api/v1').replace(/\/$/, '');
+    // Comma-separated: OpenRouter moves to the next model when one is busy or removed.
+    const models = (env('AI_MODEL') || 'google/gemma-4-31b-it:free,z-ai/glm-5.3:free,openrouter/free').split(',').map((s) => s.trim()).filter(Boolean);
+    const fallbacks = new URL(base).hostname === 'openrouter.ai' && models.length > 1;
     const ai = await fetch(`${base}/chat/completions`, {
       method: 'POST', signal: AbortSignal.timeout(40_000),
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${env('AI_API_KEY')}` },
       body: JSON.stringify({
-        model: env('AI_MODEL') || 'gemini-3.8-flash', max_tokens: 3000,
+        ...(fallbacks ? { models: models.slice(0, 3) } : { model: models[0] }), max_tokens: 3000,
         messages: [{ role: 'system', content: prompt(language, cat.text) }, ...messages]
       })
     });

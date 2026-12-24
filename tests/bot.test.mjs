@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildEntry, nameKey, officialUrl, parseAnswer, prefilter } from '../scripts/discover-linux.mjs';
+import { buildEntry, modelFields, nameKey, officialUrl, parseAnswer, prefilter } from '../scripts/discover-linux.mjs';
 
 const now = Date.parse('2026-12-24');
 const repo = { full_name: 'acme/novaos', name: 'novaos', description: 'NovaOS Linux', homepage: 'https://novaos.org', stargazers_count: 200, pushed_at: '2026-12-01', license: { spdx_id: 'GPL-3.0' } };
@@ -44,6 +44,11 @@ test('fixed rules drop the projects the old bot published', () => {
   assert.equal(pass({ pushed_at: '2024-01-01' }), false);
   assert.equal(prefilter(repo, new Set(), { 'acme/novaos': { at: '2026-12-01' } }, now), false);
   assert.equal(prefilter(repo, new Set(), { 'acme/novaos': { at: '2026-01-01' } }, now), true);
+});
+test('fallback list is sent to OpenRouter only', () => {
+  const models = ['a', 'b'];
+  assert.deepEqual(modelFields({ url: 'https://openrouter.ai/api/v1/x', models }), { models });
+  assert.deepEqual(modelFields({ url: 'https://other.test/x', models }), { model: 'a' });
 });
 test('reads JSON inside a code fence and survives garbage', () => {
   assert.deepEqual(parseAnswer('```json\n{"a":1}\n```'), { a: 1 });

@@ -16,7 +16,7 @@ Setup of the AI features: see [SETUP.md](SETUP.md).
 
 **Bot.** Searches GitHub, removes obvious non-distributions, then an AI model reads each README. A system is added to `data/ai-distros.json` only if it is an installable OS, the model quotes real text from the README, and the project has its own working website. Links always come from GitHub metadata, never from the model. Up to 5 systems are added per run. `data/ai-reviewed.json` remembers earlier decisions; delete a line there to have a project reviewed again.
 
-**Advisor.** Accepts requests from the site only, limits message size, allows 6 messages a minute and 40 a day per visitor and 500 a day for the whole site, and recommends only systems in the catalog. If the AI is unavailable, the chat shows matches from the catalog instead.
+**Advisor.** Accepts requests from the site only, limits message size, allows 6 messages a minute and 15 a day per visitor and 40 a day for the whole site, and recommends only systems in the catalog. Both AI parts use free OpenRouter models by default. If the AI is unavailable, the chat shows matches from the catalog instead.
 
 ## Security
 
