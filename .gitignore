@@ -1,0 +1,7 @@
+.env
+.env.*
+supabase/.temp/
+supabase/functions/.env
+node_modules/
+*.pem
+*.key

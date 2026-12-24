@@ -1,0 +1,4 @@
+# The advisor is public (guests may ask), so it does its own checks:
+# allowed origins, input limits and database-backed rate limits.
+[functions.os-advisor]
+verify_jwt = false

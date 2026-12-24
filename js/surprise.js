@@ -18,6 +18,7 @@
   const isNobara = value => /nobara/i.test(String(value || ''));
 
   const canonicalize = (value, name = '') => {
+    if (!value || String(value).startsWith('#')) return value; // in-page links stay as they are
     try {
       const url = new URL(value, document.baseURI);
       if (url.hostname === 'nobaraproject.org' && /^\/download(?:-|\/|$)/.test(url.pathname)) return NOBARA_DOWNLOAD;
@@ -65,7 +66,7 @@
   };
 
   const loadSupportModules = () => {
-    ['js/i18n.js','js/rebrand.js','js/feature-pack.js','js/logo-resilience.js','js/linux-expansion.js','js/site-health.js']
+    ['js/i18n.js?v=ai-20261224-1','js/rebrand.js','js/feature-pack.js?v=ai-20261224-1','js/logo-resilience.js','js/linux-expansion.js','js/site-health.js']
       .forEach(loadOnce);
   };
 

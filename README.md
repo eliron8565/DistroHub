@@ -1,47 +1,30 @@
-# DistroHub
+# OSPulse (DistroHub)
 
-**Discover your next operating system.**
+**Discover your next operating system:** https://eliron8565.github.io/DistroHub/
 
-DistroHub is an open and alternative operating-system discovery platform. Linux is the largest catalog, but the project also covers Gaming OS, BSD, Mobile, Retro, Media/HTPC and experimental operating systems — with no Windows catalog.
+A catalog of open operating systems (Linux, gaming, BSD, mobile, retro and media) with search, comparison, recommendations, an AI advisor and an AI bot that finds new distributions. Plain HTML, CSS and JavaScript, no build step.
 
-## Current architecture
+Setup of the AI features: see [SETUP.md](SETUP.md).
 
-- Vanilla HTML/CSS/JavaScript — no heavy frontend framework or build step.
-- Unified OS discovery catalog with search, filters, favorites, history, comparison and recommendations.
-- Dedicated cyberpunk-inspired Gaming OS experience.
-- Official website/download/documentation links wherever catalog data provides them.
-- Real logo assets are preferred over emoji placeholders; generic icons are used only as fallbacks.
-- Responsive desktop, tablet and mobile layouts.
+## How the AI parts work
 
-## Supabase Auth
+| Part | Runs in | Key is stored in |
+| --- | --- | --- |
+| Catalog bot (`scripts/discover-linux.mjs`) | GitHub Actions, every day | GitHub Actions secret `AI_API_KEY` |
+| Advisor (`supabase/functions/os-advisor`) | Supabase Edge Function | Supabase secret `AI_API_KEY` |
+| Chat window (`js/advisor.js`) | Visitor's browser | No key |
 
-The frontend is prepared for Supabase Auth using the project URL configured in `js/supabase.js`.
+**Bot.** Searches GitHub, removes obvious non-distributions, then an AI model reads each README. A system is added to `data/ai-distros.json` only if it is an installable OS, the model quotes real text from the README, and the project has its own working website. Links always come from GitHub metadata, never from the model. Up to 5 systems are added per run. `data/ai-reviewed.json` remembers earlier decisions; delete a line there to have a project reviewed again.
 
-Add the **Supabase Publishable Key** to `js/config.js`:
+**Advisor.** Accepts requests from the site only, limits message size, allows 6 messages a minute and 40 a day per visitor and 500 a day for the whole site, and recommends only systems in the catalog. If the AI is unavailable, the chat shows matches from the catalog instead.
 
-```js
-window.DISTROHUB_SUPABASE_PUBLISHABLE_KEY = 'YOUR_PUBLISHABLE_KEY';
-```
+## Security
 
-Never place a `service_role` key, secret key, database password, or other server credential in the frontend. Supabase RLS must remain the authority for per-user data access.
+- `js/config.js` holds the Supabase *publishable* key, which is public by design. Never put a secret or `service_role` key in any file here.
+- User data is protected by Supabase Row Level Security (RLS), so every table must have it enabled.
+- A Content-Security-Policy blocks scripts that are not part of the site. Inline handlers such as `onclick="..."` do not run; use `data-act` or `addEventListener`.
+- If you edit the inline script in `index.html`, update its `sha256-` value in the policy.
 
-The client integration supports email/password sign-up, sign-in, sign-out, favorites and history synchronization through the existing `profiles`, `user_favorites`, and `user_history` tables when their column names match the fields used by `js/supabase.js`.
+## Tests
 
-## Data
-
-- `data/distros.json` — existing Linux catalog.
-- `data/extra-distros.json` — additional Linux catalog.
-- `data/gaming-os.json` — dedicated gaming systems and gaming capabilities.
-- `data/operating-systems.json` — BSD, Mobile, Alternative OS and Media/HTPC catalog.
-
-## Security notes
-
-- User data operations include `user_id` from the authenticated Supabase session; RLS must enforce that `auth.uid()` matches the row owner.
-- No SQL is constructed in the browser.
-- External links use `noopener noreferrer` for new tabs.
-- User-provided text rendered into the UI is escaped before insertion.
-- The project is intentionally static-host friendly. HTTP response security headers such as HSTS and a server-level CSP should be configured by the hosting platform when available.
-
-## Project goal
-
-DistroHub aims to become a high-quality operating-system discovery platform for people who want open, free, technical, privacy-friendly, gaming-friendly and alternative computing environments.
+`node --test tests/*.test.mjs` (Node 22.18 or newer)

@@ -1,0 +1,8 @@
+/* Layout fixes: right-to-left pages, dialogs above the header, and messages clear of the advisor button. */
+html,body{overflow-x:clip}
+.modal,.auth-modal,.profile-modal,.owner-modal{z-index:10050!important}
+.toast{z-index:20010!important;bottom:88px!important}
+[dir=rtl] :is(h1,h2,h3,h1 span,a,b,strong,button,input,select,textarea,label){font-family:Inter,Heebo,system-ui,sans-serif}
+[dir=rtl] body{font-family:Inter,Heebo,system-ui,sans-serif}
+[dir=rtl] :is(h1,h2,h3){letter-spacing:0!important}
+[dir=rtl] .hero-copy h1{font-size:clamp(2.7rem,5.6vw,5.4rem);line-height:1.08}
