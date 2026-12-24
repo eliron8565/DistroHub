@@ -1,38 +1,51 @@
-name: Weekly Linux Discovery
+name: AI Linux Discovery
 
 on:
   schedule:
-    - cron: '17 3 * * 0'
+    - cron: '17 3 * * *' # every day
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: linux-discovery
+  cancel-in-progress: false
+
 jobs:
   discover-linux:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
+      # Actions are pinned to exact commits so a hijacked tag cannot read the AI key.
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
-          node-version: 20
+          node-version: 22
 
-      - name: Discover Linux distributions
+      - name: Test the bot's safety rules
+        run: node --test tests/bot.test.mjs
+
+      - name: Discover and review Linux distributions
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
         run: node scripts/discover-linux.mjs
 
       - name: Commit catalog updates
         run: |
           git config user.name 'OSPulse Bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/auto-linux.json data/discovery-candidates.json
+          git add data/ai-distros.json data/ai-reviewed.json
           if git diff --cached --quiet; then
             echo 'No catalog changes.'
           else
-            git commit -m 'chore(data): weekly Linux discovery update'
+            git commit -m 'chore(data): AI Linux discovery update'
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           fi

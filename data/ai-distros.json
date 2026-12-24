@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ai-siderolabstalos",
+    "name": "Talos Linux",
+    "type": "Linux",
+    "description": "Secure, immutable, minimal Linux operating system designed to run Kubernetes nodes, virtual machines, and containers via an API.",
+    "category": [
+      "Server",
+      "Security",
+      "Immutable",
+      "Cloud"
+    ],
+    "useCases": [
+      "Server",
+      "Security",
+      "Immutable",
+      "Cloud"
+    ],
+    "base": "Independent",
+    "desktop": "—",
+    "packageManager": "—",
+    "architecture": [
+      "x86_64",
+      "ARM64"
+    ],
+    "difficulty": "Advanced",
+    "license": "MPL-2.0",
+    "openSource": true,
+    "website": "https://siderolabs.com/talos-linux",
+    "download": "https://siderolabs.com/talos-linux",
+    "docs": "https://siderolabs.com/talos-linux",
+    "sourceRepo": "siderolabs/talos",
+    "addedBy": "ai",
+    "addedAt": "2026-12-24"
+  }
+]

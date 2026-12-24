@@ -162,7 +162,7 @@
     tagSystems(app);
     app.renderTypes?.();
     app.populateCompare?.();
-    app.setText?.('statTotal', `${app.systems.length}+`);
+    app.setText?.('statTotal', `${app.systems.length}`);
     app.setText?.('gamingCount', app.gaming?.length || 0);
     restoreHashFilter(app);
     app.applyFilters?.();

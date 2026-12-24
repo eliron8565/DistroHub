@@ -53,8 +53,8 @@
       }
     }
     const chips = document.getElementById('typeFilters');
-    if (chips && ![...chips.querySelectorAll('button')].some(b => b.textContent.trim().toLowerCase() === 'anime linux')) {
-      const b = document.createElement('button'); b.className = 'chip'; b.textContent = 'Anime Linux';
+    if (chips && ![...chips.querySelectorAll('button')].some(b => (b.dataset.catalogFilter || b.textContent).trim().toLowerCase() === 'anime linux')) {
+      const b = document.createElement('button'); b.className = 'chip'; b.textContent = 'Anime Linux'; b.dataset.catalogFilter = 'Anime Linux';
       b.addEventListener('click', () => {
         const filter = document.getElementById('typeFilter');
         if (filter) filter.value = 'Anime Linux';
@@ -67,7 +67,7 @@
   function refresh(app) {
     ensureEntries(app);
     ensureUI(app);
-    app.setText?.('statTotal', `${app.systems.length}+`);
+    app.setText?.('statTotal', `${app.systems.length}`);
     app.applyFilters?.();
     app.populateCompare?.();
   }

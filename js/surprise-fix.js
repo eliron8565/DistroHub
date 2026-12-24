@@ -40,7 +40,7 @@
     const original = button.innerHTML;
     button.disabled = true;
     button.classList.add('surprising');
-    button.innerHTML = '<i class="fa-solid fa-dice-d20 fa-spin"></i> Rolling...';
+    button.innerHTML = 'Rolling...';
 
     const grid = document.getElementById('systemGrid');
     grid?.classList.add('surprise-pulse');
@@ -53,7 +53,7 @@
       } finally {
         button.disabled = false;
         button.classList.remove('surprising');
-        button.innerHTML = original || '<i class="fa-solid fa-shuffle"></i> Surprise me';
+        button.innerHTML = original || 'Surprise me';
         state.busy = false;
       }
     }, 700);

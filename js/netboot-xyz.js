@@ -46,12 +46,12 @@
   function ensureChip() {
     const chips = document.getElementById('typeFilters');
     if (!chips) return;
-    const existing = [...chips.querySelectorAll('button')].find(b => b.textContent.trim().toLowerCase() === 'network boot');
+    const existing = [...chips.querySelectorAll('button')].find(b => (b.dataset.catalogFilter || b.textContent).trim().toLowerCase() === 'network boot');
     if (existing) return;
     const button = document.createElement('button');
     button.className = 'chip';
     button.dataset.netbootFilter = 'true';
-    button.textContent = 'Network Boot';
+    button.textContent = 'Network Boot'; button.dataset.catalogFilter = 'Network Boot';
     button.addEventListener('click', () => {
       const filter = document.getElementById('typeFilter');
       if (filter) filter.value = 'Network Boot';
@@ -84,7 +84,7 @@
     app.populateCompare?.();
     app.renderFavorites?.();
     app.updateStats?.();
-    app.setText?.('statTotal', `${app.systems.length}+`);
+    app.setText?.('statTotal', `${app.systems.length}`);
   }
 
   function install() {

@@ -1,0 +1,26 @@
+{
+  "termux/termux-packages": {
+    "at": "2026-12-24",
+    "result": "rejected",
+    "reason": "It is a package build system and repository for the Termux Android app, not a standalone installable operating system."
+  },
+  "89luca89/distrobox": {
+    "at": "2026-12-24",
+    "result": "rejected",
+    "reason": "It is a terminal wrapper for containers, not a standalone OS."
+  },
+  "siderolabs/talos": {
+    "at": "2026-12-24",
+    "result": "added"
+  },
+  "AppImage/AppImageKit": {
+    "at": "2026-12-24",
+    "result": "rejected",
+    "reason": "AppImageKit is an application packaging and runtime toolkit, not a complete installable operating system; it runs on top of existing Linux distributions."
+  },
+  "TheAssassin/AppImageLauncher": {
+    "at": "2026-12-24",
+    "result": "rejected",
+    "reason": "It is a desktop integration helper/launcher application for AppImages, not a bootable operating system."
+  }
+}
