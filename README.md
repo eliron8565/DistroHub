@@ -25,6 +25,10 @@ Setup of the AI features: see [SETUP.md](SETUP.md).
 - A Content-Security-Policy blocks scripts that are not part of the site. The Supabase library is locked to one exact version by an integrity hash. Inline handlers such as `onclick="..."` do not run; use `data-act` or `addEventListener`.
 - If you edit the inline script in `index.html`, update its `sha256-` value in the policy.
 
+## Design
+
+All styles live in `css/app.css` (tokens at the top) and `css/advisor.css`. One graphite palette, one amber accent, IBM Plex type. The amber selection bar of the boot menu marks every current item. Hebrew interface text is in `js/i18n-text.js`. Design pass made with [unslop](https://x.com/heydamir) by Damir Sokolovsky (CC BY 4.0).
+
 ## Tests
 
 `node --test tests/*.test.mjs` (Node 22.18 or newer)

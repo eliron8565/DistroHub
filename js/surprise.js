@@ -2,18 +2,6 @@
 (() => {
   'use strict';
 
-  if (!document.getElementById('dh-surprise-style')) {
-    const style = document.createElement('style');
-    style.id = 'dh-surprise-style';
-    style.textContent = `
-      #randomBtn.surprising, #randomBtnHome.surprising { pointer-events:none; transform:translateY(-1px) scale(.98); opacity:.9; }
-      #randomBtn.surprising i, #randomBtnHome.surprising i { margin-right:.35rem; }
-      #systemGrid.surprise-pulse { animation:dhSurprisePulse .7s ease both; }
-      @keyframes dhSurprisePulse { 0%{filter:none;transform:scale(1)} 35%{filter:brightness(1.35) saturate(1.2);transform:scale(.995)} 70%{filter:brightness(1.08);transform:scale(1.002)} 100%{filter:none;transform:scale(1)} }
-    `;
-    document.head.appendChild(style);
-  }
-
   const NOBARA_DOWNLOAD = 'https://nobaraproject.org/download.html';
   const isNobara = value => /nobara/i.test(String(value || ''));
 
@@ -66,7 +54,7 @@
   };
 
   const loadSupportModules = () => {
-    ['js/i18n.js?v=ai-20261224-1','js/rebrand.js','js/feature-pack.js?v=ai-20261224-1','js/logo-resilience.js','js/linux-expansion.js','js/site-health.js']
+    ['js/feature-pack.js?v=boot-1','js/oslab-random.js?v=boot-1','js/logo-resilience.js','js/linux-expansion.js','js/site-health.js']
       .forEach(loadOnce);
   };
 

@@ -67,7 +67,7 @@
   function refresh(app) {
     ensureEntries(app);
     ensureUI(app);
-    app.setText?.('statTotal', `${app.systems.length}+`);
+    app.setText?.('statTotal', `${app.systems.length}`);
     app.applyFilters?.();
     app.populateCompare?.();
   }

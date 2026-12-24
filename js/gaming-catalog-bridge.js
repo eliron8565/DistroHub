@@ -27,7 +27,7 @@
     });
     window.app.systems=[...byId.values()];
     window.app.filtered=[...window.app.systems];
-    if(typeof window.app.setText==='function') window.app.setText('statTotal',`${window.app.systems.length}+`);
+    if(typeof window.app.setText==='function') window.app.setText('statTotal',`${window.app.systems.length}`);
     if(typeof window.app.setText==='function') window.app.setText('gamingCount',window.app.gaming.length);
     if(typeof window.app.renderAll==='function') window.app.renderAll();
     else if(typeof window.app.applyFilters==='function') window.app.applyFilters();

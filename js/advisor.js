@@ -4,7 +4,7 @@
   const ENDPOINT = 'https://ucwqjkokqfrbhlhpqmqa.supabase.co/functions/v1/os-advisor';
   const TEXT = {
     en: {
-      open: 'Ask the AI advisor', title: 'OS advisor', close: 'Close', reset: 'Start over', send: 'Send', placeholder: 'What do you need the computer for?',
+      open: 'Ask the advisor', title: 'OS advisor', close: 'Close', reset: 'Start over', send: 'Send', placeholder: 'What do you need the computer for?',
       hello: 'Tell me about your computer and what you use it for, and I will suggest a system that fits.',
       starters: ['I have an old laptop with 4 GB of RAM', 'I want to play Steam games', 'I am moving from Windows for the first time'],
       wait: 'Thinking…', privacy: 'Messages are sent to an AI service. Do not share passwords or personal details. AI can be wrong.',
@@ -12,7 +12,7 @@
       slow_down: 'Too many messages in a short time. Wait a minute and try again.', daily_limit: 'Today’s message limit has been reached. Try again tomorrow, or use “Find my OS”.'
     },
     he: {
-      open: 'התייעצות עם AI', title: 'יועץ מערכות הפעלה', close: 'סגירה', reset: 'שיחה חדשה', send: 'שליחה', placeholder: 'למה משמש המחשב שלך?',
+      open: 'שאלה ליועץ', title: 'יועץ מערכות הפעלה', close: 'סגירה', reset: 'שיחה חדשה', send: 'שליחה', placeholder: 'למה משמש המחשב שלך?',
       hello: 'ספרו לי על המחשב שלכם ולמה הוא משמש, ואציע מערכת שמתאימה לכם.',
       starters: ['יש לי מחשב נייד ישן עם 4GB זיכרון', 'אני רוצה לשחק במשחקי Steam', 'אני עובר מ-Windows בפעם הראשונה'],
       wait: 'חושב…', privacy: 'ההודעות נשלחות לשירות AI. אל תשתפו סיסמאות או פרטים אישיים. ה-AI עלול לטעות.',
@@ -107,7 +107,7 @@
   function close() { els.panel.hidden = true; els.fab.hidden = false; (lastFocus?.isConnected && lastFocus !== document.body ? lastFocus : els.fab).focus(); }
   function translate() {
     els.fabText.textContent = t('open'); els.title.textContent = t('title'); els.input.placeholder = t('placeholder'); els.privacy.textContent = t('privacy');
-    [[els.close, 'close'], [els.reset, 'reset'], [els.send, 'send'], [els.input, 'placeholder']].forEach(([el, k]) => el.setAttribute('aria-label', t(k)));
+    [[els.fab, 'open'], [els.close, 'close'], [els.reset, 'reset'], [els.send, 'send'], [els.input, 'placeholder']].forEach(([el, k]) => el.setAttribute('aria-label', t(k)));
     document.querySelectorAll('[data-advisor-label]').forEach(el => { el.textContent = t('open'); });
     if (!history.length && !busy) welcome();
   }

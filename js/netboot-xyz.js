@@ -84,7 +84,7 @@
     app.populateCompare?.();
     app.renderFavorites?.();
     app.updateStats?.();
-    app.setText?.('statTotal', `${app.systems.length}+`);
+    app.setText?.('statTotal', `${app.systems.length}`);
   }
 
   function install() {

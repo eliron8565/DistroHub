@@ -34,7 +34,7 @@
         });
         instance.systems = [...map.values()];
         instance.filtered = [...instance.systems];
-        if (typeof instance.setText === 'function') instance.setText('statTotal', `${instance.systems.length}+`);
+        if (typeof instance.setText === 'function') instance.setText('statTotal', `${instance.systems.length}`);
         if (typeof instance.renderAll === 'function') instance.renderAll();
         console.info(`[OSPulse] Curated Linux catalog loaded: +${normalized.length} entries (${instance.systems.length} total).`);
       };

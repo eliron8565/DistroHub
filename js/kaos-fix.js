@@ -36,7 +36,7 @@
     else app.systems.push(typeof app.normalize === 'function' ? app.normalize(KAOS, 'Linux') : KAOS);
     if (typeof app.applyFilters === 'function') app.applyFilters();
     if (typeof app.populateCompare === 'function') app.populateCompare();
-    if (typeof app.setText === 'function') app.setText('statTotal', `${app.systems.length}+`);
+    if (typeof app.setText === 'function') app.setText('statTotal', `${app.systems.length}`);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply, { once: true });
