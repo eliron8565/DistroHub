@@ -40,7 +40,7 @@
 
   const add = () => {
     const app = window.app;
-    if (!app || !Array.isArray(app.systems)) return false;
+    if (!app?.loaded) return false;
     if (app.systems.some(s => String(s.name).toLowerCase() === 'proton os')) return true;
     const normalized = typeof app.normalize === 'function' ? app.normalize(protonOS, 'Linux') : protonOS;
     app.systems.push(normalized);

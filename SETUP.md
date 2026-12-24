@@ -38,6 +38,23 @@ select tablename, policyname, roles, cmd, qual, with_check from pg_policies wher
 
 בכל טבלה `rowsecurity` צריך להיות `true`.
 
+## 5. מיילים: אימות הרשמה ואיפוס סיסמה
+
+**כתובת האתר.** ב-Supabase, תחת **Authentication → URL Configuration**:
+- **Site URL**: `https://eliron8565.github.io/DistroHub/`
+- **Redirect URLs → Add URL**: `https://eliron8565.github.io/DistroHub/`
+
+**שליחת המיילים.** השירות המובנה של Supabase שולח רק לחברי הצוות של הפרויקט, ועד 2 הודעות בשעה. כדי שכל משתמש יקבל מייל צריך לחבר שירות שליחה. הדרך הפשוטה בלי דומיין היא חשבון Gmail:
+
+1. פותחים חשבון Gmail נפרד לאתר. לא משתמשים בחשבון האישי, כי הסיסמה שיוצרים בשלב 3 נותנת גישה לתיבה.
+2. מפעילים בו אימות דו-שלבי.
+3. יוצרים סיסמת אפליקציה: https://myaccount.google.com/apppasswords
+4. ב-Supabase, תחת **Authentication → Emails → SMTP Settings**, מפעילים **Enable custom SMTP** וממלאים:
+   - Sender email ו-Username: כתובת ה-Gmail החדשה
+   - Sender name: `OSPulse`
+   - Host: `smtp.gmail.com`, Port: `465`
+   - Password: סיסמת האפליקציה
+
 ## אם מפתח דלף
 
 מוחקים אותו ב-OpenRouter, יוצרים חדש ומחליפים במקום שבו היה שמור. אין צורך לשנות את הקוד.

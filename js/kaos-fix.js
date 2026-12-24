@@ -27,7 +27,7 @@
 
   function apply() {
     const app = window.app;
-    if (!app || !Array.isArray(app.systems) || !app.systems.length) {
+    if (!app?.loaded) {
       setTimeout(apply, 120);
       return;
     }

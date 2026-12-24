@@ -3,7 +3,7 @@
   const sleep=(ms)=>new Promise(r=>setTimeout(r,ms));
   async function load(){
     for(let i=0;i<120;i++){
-      if(window.app && Array.isArray(window.app.gaming) && Array.isArray(window.app.systems)) break;
+      if(window.app?.loaded) break;
       await sleep(100);
     }
     if(!window.app || !Array.isArray(window.app.gaming) || !Array.isArray(window.app.systems)) return;

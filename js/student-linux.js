@@ -170,7 +170,7 @@
 
   function install() {
     const app = window.app;
-    if (!app || !Array.isArray(app.systems) || !app.systems.length) {
+    if (!app?.loaded) {
       setTimeout(install, 100);
       return;
     }
