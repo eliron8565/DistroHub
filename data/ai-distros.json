@@ -1,5 +1,34 @@
 [
   {
+    "id": "ai-anduin2017anduinos",
+    "name": "AnduinOS",
+    "type": "Linux",
+    "description": "AnduinOS is an Ubuntu-based Linux distribution designed to provide a familiar and easy-to-use experience for users transitioning to Linux.",
+    "category": [
+      "Desktop",
+      "Beginner Friendly"
+    ],
+    "useCases": [
+      "Desktop",
+      "Beginner Friendly"
+    ],
+    "base": "Ubuntu",
+    "desktop": "GNOME",
+    "packageManager": "apt",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Beginner",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://www.anduinos.com/",
+    "download": "https://www.anduinos.com/",
+    "docs": "https://www.anduinos.com/",
+    "sourceRepo": "Anduin2017/AnduinOS",
+    "addedBy": "ai",
+    "addedAt": "2026-12-25"
+  },
+  {
     "id": "ai-siderolabstalos",
     "name": "Talos Linux",
     "type": "Linux",

@@ -22,5 +22,49 @@
     "at": "2026-12-24",
     "result": "rejected",
     "reason": "It is a desktop integration helper/launcher application for AppImages, not a bootable operating system."
+  },
+  "armbian/build": {
+    "at": "2026-12-25",
+    "result": "rejected",
+    "reason": "It is a build framework for compiling custom OS images, not a ready-to-install distribution."
+  },
+  "ravindu644/Droidspaces-OSS": {
+    "at": "2026-12-25",
+    "result": "rejected",
+    "reason": "The project is a container runtime, not a standalone OS that can be installed and booted."
+  },
+  "AndronixApp/AndronixOrigin": {
+    "at": "2026-12-25",
+    "result": "rejected",
+    "reason": "Android app, not a standalone computer operating system"
+  },
+  "opencardev/crankshaft": {
+    "at": "2026-12-25",
+    "result": "rejected",
+    "reason": "The project aims to turn a Raspberry Pi into an Android Auto head unit, not to provide a complete operating system."
+  },
+  "systemd/mkosi": {
+    "at": "2026-12-25",
+    "result": "rejected",
+    "reason": "mkosi is a wrapper tool for generating OS disk images, not a bootable operating system itself."
+  },
+  "FydeOS/chromium_os-raspberry_pi": {
+    "at": "2026-12-25",
+    "result": "rejected",
+    "reason": "website not reachable"
+  },
+  "ThisSeanZhang/landscape": {
+    "at": "2026-12-25",
+    "result": "rejected",
+    "reason": "It is a network routing utility for Linux distributions, not a complete operating system."
+  },
+  "Anduin2017/AnduinOS": {
+    "at": "2026-12-25",
+    "result": "added"
+  },
+  "Code-Hex/vz": {
+    "at": "2026-12-25",
+    "result": "rejected",
+    "reason": "It is a Go library for Apple Virtualization.framework, not an installable operating system image."
   }
 }
