@@ -29,6 +29,129 @@
     "addedAt": "2026-12-25"
   },
   {
+    "id": "ai-furroslinuxfurros",
+    "name": "FurrOS",
+    "type": "Linux",
+    "description": "FurrOS is an x86_64 Linux distribution with Live ISO images, an installer, and Xfce desktop, offered in Arch-based and Ubuntu-based editions.",
+    "category": [
+      "Desktop",
+      "Beginner Friendly"
+    ],
+    "useCases": [
+      "Desktop",
+      "Beginner Friendly"
+    ],
+    "base": "Arch Linux",
+    "desktop": "Xfce",
+    "packageManager": "pacman",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Beginner",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://furros.xyz/",
+    "download": "https://furros.xyz/",
+    "docs": "https://furros.xyz/",
+    "sourceRepo": "FurrOS-linux/FurrOS",
+    "addedBy": "ai",
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "ai-lordbasexlordos",
+    "name": "LordOS",
+    "type": "Linux",
+    "description": "LordOS is a Debian-based Linux distribution featuring a custom Wayland desktop environment and native applications for 64-bit PCs and Raspberry Pi 5.",
+    "category": [
+      "Desktop",
+      "Lightweight",
+      "Privacy",
+      "Security"
+    ],
+    "useCases": [
+      "Desktop",
+      "Lightweight",
+      "Privacy",
+      "Security"
+    ],
+    "base": "Debian",
+    "desktop": "Custom Wayland desktop",
+    "packageManager": "apt",
+    "architecture": [
+      "x86_64",
+      "ARM64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://lordos.org/",
+    "download": "https://lordos.org/",
+    "docs": "https://lordos.org/",
+    "sourceRepo": "lordbasex/LordOS",
+    "addedBy": "ai",
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "ai-zhovneronefilelinux",
+    "name": "One File Linux",
+    "type": "Linux",
+    "description": "Minimal Alpine-based live Linux distribution packaged as a single EFI file that boots on UEFI PCs and Macs without installation.",
+    "category": [
+      "Lightweight",
+      "Security",
+      "Old Hardware"
+    ],
+    "useCases": [
+      "Lightweight",
+      "Security",
+      "Old Hardware"
+    ],
+    "base": "Alpine Linux",
+    "desktop": "—",
+    "packageManager": "apk",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "See project",
+    "openSource": false,
+    "website": "https://hub.zhovner.com/geek/one-file-linux/",
+    "download": "https://hub.zhovner.com/geek/one-file-linux/",
+    "docs": "https://hub.zhovner.com/geek/one-file-linux/",
+    "sourceRepo": "zhovner/OneFileLinux",
+    "addedBy": "ai",
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "ai-papercomputecostereos",
+    "name": "stereOS",
+    "type": "Linux",
+    "description": "stereOS is a minimal, hardened Linux distribution designed for AI agent workloads.",
+    "category": [
+      "Server",
+      "Lightweight"
+    ],
+    "useCases": [
+      "Server",
+      "Lightweight"
+    ],
+    "base": "Independent",
+    "desktop": "—",
+    "packageManager": "nix",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "See project",
+    "openSource": true,
+    "website": "https://stereos.ai/",
+    "download": "https://stereos.ai/",
+    "docs": "https://stereos.ai/",
+    "sourceRepo": "papercomputeco/stereOS",
+    "addedBy": "ai",
+    "addedAt": "2026-12-26"
+  },
+  {
     "id": "ai-siderolabstalos",
     "name": "Talos Linux",
     "type": "Linux",
@@ -61,5 +184,38 @@
     "sourceRepo": "siderolabs/talos",
     "addedBy": "ai",
     "addedAt": "2026-12-24"
+  },
+  {
+    "id": "ai-wildoriginswildos",
+    "name": "Wild OS",
+    "type": "Linux",
+    "description": "Wild OS is a Debian-based Linux desktop distribution with KDE Plasma, a Windows-style interface, optional Windows 11 virtualization, and built-in security features.",
+    "category": [
+      "Desktop",
+      "Privacy",
+      "Security",
+      "Gaming"
+    ],
+    "useCases": [
+      "Desktop",
+      "Privacy",
+      "Security",
+      "Gaming"
+    ],
+    "base": "Debian",
+    "desktop": "KDE Plasma",
+    "packageManager": "apt",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Beginner",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://wildos.io/",
+    "download": "https://wildos.io/",
+    "docs": "https://wildos.io/",
+    "sourceRepo": "wildorigins/wildos",
+    "addedBy": "ai",
+    "addedAt": "2026-12-26"
   }
 ]

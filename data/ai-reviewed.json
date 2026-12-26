@@ -66,5 +66,50 @@
     "at": "2026-12-25",
     "result": "rejected",
     "reason": "It is a Go library for Apple Virtualization.framework, not an installable operating system image."
+  },
+  "libretro/Lakka-LibreELEC": {
+    "at": "2026-12-26",
+    "result": "rejected",
+    "reason": "already in catalog"
+  },
+  "kairos-io/kairos": {
+    "at": "2026-12-26",
+    "result": "rejected",
+    "reason": "Meta-distribution framework for building immutable OS images, not a single complete OS product for direct installation."
+  },
+  "zhovner/OneFileLinux": {
+    "at": "2026-12-26",
+    "result": "added"
+  },
+  "skiffos/SkiffOS": {
+    "at": "2026-12-26",
+    "result": "rejected",
+    "reason": "website not reachable"
+  },
+  "FurrOS-linux/FurrOS": {
+    "at": "2026-12-26",
+    "result": "added"
+  },
+  "lordbasex/LordOS": {
+    "at": "2026-12-26",
+    "result": "added"
+  },
+  "distr1/distri": {
+    "at": "2026-12-26",
+    "result": "rejected",
+    "reason": "low confidence"
+  },
+  "WMAL/kodachios": {
+    "at": "2026-12-26",
+    "result": "rejected",
+    "reason": "evidence not found in README"
+  },
+  "wildorigins/wildos": {
+    "at": "2026-12-26",
+    "result": "added"
+  },
+  "papercomputeco/stereOS": {
+    "at": "2026-12-26",
+    "result": "added"
   }
 }
