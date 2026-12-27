@@ -17,7 +17,8 @@
     const disc = $('bootDisc');
     disc.style.setProperty('--c', color);
     disc.replaceChildren(slug ? Object.assign(new Image(), { src: `https://cdn.simpleicons.org/${slug}/ffffff`, alt: '' }) : Object.assign(document.createElement('b'), { textContent: name }));
-    disc.classList.remove('turn'); void disc.offsetWidth; disc.classList.add('turn');
+    const pane = disc.parentElement;
+    pane.classList.remove('turn'); void pane.offsetWidth; pane.classList.add('turn'); // disc and text arrive together
     $('bootName').textContent = name;
     if (!system) return;
     const need = window.OSPulseRequirements?.get(system) || {};
