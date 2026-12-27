@@ -29,6 +29,10 @@ Setup of the AI features: see [SETUP.md](SETUP.md).
 
 All styles live in `css/app.css` (tokens at the top) and `css/advisor.css`. One graphite palette, one amber accent, IBM Plex type. The amber selection bar of the boot menu marks every current item. Hebrew interface text is in `js/i18n-text.js`. Design pass made with [unslop](https://x.com/heydamir) by Damir Sokolovsky (CC BY 4.0).
 
+The slashed zero in `fonts/` comes from IBM Plex (SIL Open Font License, `fonts/LICENSE.txt`).
+
+`preview.png` is the image shown when the site is shared.
+
 ## Tests
 
 `node --test tests/*.test.mjs` (Node 22.18 or newer)

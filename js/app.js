@@ -15,6 +15,7 @@ class DistroHubApp {
     return {...s,name:String(s.name||'Unnamed OS'),id:String(s.id||this.slug(s.name||Math.random())),type:String(s.type||fallbackType),category,architecture,useCases:Array.isArray(s.useCases)?s.useCases:[],description:String(s.description||s.fullDescription||''),license:String(s.license||'Open source'),openSource:s.openSource!==false};
   }
   async loadData(){
+    this.failed='';
     try{
       const [linux,extra,gaming,open,ai,more,more2]=await Promise.all([
         this.getJson('data/distros.json'),this.getJson('data/extra-distros.json'),this.getJson('data/gaming-os.json'),this.getJson('data/operating-systems.json'),
@@ -37,8 +38,7 @@ class DistroHubApp {
       console.info(`[DistroHub] Loaded ${this.systems.length} systems and ${this.gaming.length} gaming systems.`);
     }catch(e){
       console.error('[DistroHub] Catalog load failed:',e);
-      this.systems=[];this.gaming=[];this.filtered=[];
-      this.toast('Catalog failed to load. Check that the data files are available.');
+      this.systems=[];this.gaming=[];this.filtered=[];this.failed=navigator.onLine===false?'offline':'server';
     }
   }
   slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
@@ -92,6 +92,8 @@ class DistroHubApp {
       else if(el.dataset.act==='open')this.openById(id);
       else if(el.dataset.act==='gaming')this.openGaming(id);
       else if(el.dataset.act==='visit')this.historyEvent(id);
+      else if(el.dataset.act==='clear')document.getElementById('clearFilters')?.click();
+      else if(el.dataset.act==='retry')this.loadData().then(()=>this.renderAll());
     });
   }
   on(id,event,fn){document.getElementById(id)?.addEventListener(event,fn)}
@@ -120,8 +122,16 @@ class DistroHubApp {
   }
   renderSystems(list,target='systemGrid'){
     const el=document.getElementById(target);if(!el)return;
-    if(target==='systemGrid')this.setText('resultsCount',`${list.length} systems`);
+    if(target==='systemGrid')this.setText('resultsCount',this.failed?'':`${list.length} systems`);
+    if(target==='systemGrid'&&!list.length){el.innerHTML=this.emptyCatalog();return}
     el.innerHTML=list.length?list.map(s=>this.card(s)).join(''):target==='favoritesGrid'?'<div class="empty"><h3>No favorites yet</h3><p>Press the heart on any system to keep it here.</p></div>':'<div class="empty"><i class="fa-solid fa-satellite-dish"></i><h3>No matching systems</h3><p>Try a different filter or search term.</p></div>';
+  }
+  /* Says what went wrong and offers the way out. */
+  emptyCatalog(){
+    if(this.failed)return `<div class="empty"><h3>The catalog did not load</h3><p>${this.failed==='offline'?'This device is offline. Connect to the internet and try again.':'The site could not read its list of systems. This is on our side, not your computer.'}</p><button class="btn" type="button" data-act="retry">Try again</button></div>`;
+    const value=id=>document.getElementById(id)?.value||'';
+    const used=[value('searchInput').trim(),value('typeFilter'),value('difficultyFilter'),value('archFilter'),value('licenseFilter')&&'Open Source'].filter(Boolean);
+    return `<div class="empty"><h3>No matching systems</h3><p>Nothing in the catalog matches all of these together</p><p class="empty-terms">${used.map(x=>`<bdi>${this.esc(x)}</bdi>`).join('')}</p><button class="btn" type="button" data-act="clear">Clear filters</button></div>`;
   }
   card(s){
     const fav=this.favorites.has(s.id);const logo=s.logo||this.logoFor(s);
@@ -141,7 +151,7 @@ class DistroHubApp {
   renderGaming(filter){let list=this.gaming;if(filter&&filter!=='all')list=list.filter(s=>(s.gamingTags||[]).includes(filter));const el=document.getElementById('gamingGrid');if(!el)return;el.innerHTML=list.map(s=>`<article class="game-card" data-id="${this.esc(s.id)}"><div class="game-score"><span>${this.esc(s.performance??'—')}/10</span><small>Performance</small></div><div class="game-logo">${s.logo?`<img src="${this.esc(s.logo)}" alt="" loading="lazy">`:'<i class="fa-solid fa-gamepad"></i>'}</div><div class="card-kicker">GAMING OS</div><h3>${this.esc(s.name)}</h3><p>${this.esc(s.description)}</p><div class="game-bars"><span>Steam <b>${this.esc(s.steam||'—')}</b></span><span>Proton <b>${this.esc(s.proton||'—')}</b></span><span>Handheld <b>${this.esc(s.handheld||'—')}</b></span></div><div class="card-actions"><button class="btn small game-btn" data-act="gaming" data-os="${this.esc(s.id)}">Details</button><a class="btn small primary" href="${this.link(s.download)}" target="_blank" rel="noopener noreferrer">Download</a></div></article>`).join('')||'<div class="empty"><h3>No gaming systems found</h3></div>'}
   openGaming(id){const s=this.gaming.find(x=>x.id===id);if(s)this.open(s)}
   populateCompare(){const html=this.systems.map(s=>`<option value="${this.esc(s.id)}">${this.esc(s.name)}</option>`).join('');['compareA','compareB'].forEach(id=>{const el=document.getElementById(id);if(el)el.insertAdjacentHTML('beforeend',html)})}
-  compare(){const a=this.systems.find(s=>s.id===document.getElementById('compareA')?.value),b=this.systems.find(s=>s.id===document.getElementById('compareB')?.value);if(!a||!b||a.id===b.id)return this.toast('Choose two different systems.');const rows=[['Type','type'],['Base','base'],['License','license'],['Desktop','desktop'],['Architecture','architecture'],['Difficulty','difficulty'],['Package Manager','packageManager'],['Gaming','gaming'],['Privacy','privacy'],['Security','security'],['Hardware','hardware']];document.getElementById('comparisonResult').innerHTML=`<div class="compare-table"><div class="compare-head"><div>Feature</div><strong>${this.esc(a.name)}</strong><strong>${this.esc(b.name)}</strong></div>${rows.map(([l,k])=>`<div class="compare-row"><span>${l}</span><div>${this.esc(Array.isArray(a[k])?a[k].join(', '):a[k]||'—')}</div><div>${this.esc(Array.isArray(b[k])?b[k].join(', '):b[k]||'—')}</div></div>`).join('')}</div>`;this.comparisons=[{a:a.id,b:b.id,date:Date.now()},...this.comparisons].slice(0,20);localStorage.setItem('dh:comparisons',JSON.stringify(this.comparisons));this.renderFavorites()}
+  compare(){const a=this.systems.find(s=>s.id===document.getElementById('compareA')?.value),b=this.systems.find(s=>s.id===document.getElementById('compareB')?.value);const problem=!a&&!b?'Choose a system in both lists.':!a?'System A is empty. Choose a system.':!b?'System B is empty. Choose a system.':a.id===b.id?'Both lists have the same system. Change one of them.':'';this.fieldError('compareError',problem);if(problem)return document.getElementById(!a||a===b?'compareA':'compareB').focus();const rows=[['Type','type'],['Base','base'],['License','license'],['Desktop','desktop'],['Architecture','architecture'],['Difficulty','difficulty'],['Package Manager','packageManager'],['Gaming','gaming'],['Privacy','privacy'],['Security','security'],['Hardware','hardware']];document.getElementById('comparisonResult').innerHTML=`<div class="compare-table"><div class="compare-head"><div>Feature</div><strong>${this.esc(a.name)}</strong><strong>${this.esc(b.name)}</strong></div>${rows.map(([l,k])=>`<div class="compare-row"><span>${l}</span><div>${this.esc(Array.isArray(a[k])?a[k].join(', '):a[k]||'—')}</div><div>${this.esc(Array.isArray(b[k])?b[k].join(', '):b[k]||'—')}</div></div>`).join('')}</div>`;this.comparisons=[{a:a.id,b:b.id,date:Date.now()},...this.comparisons].slice(0,20);localStorage.setItem('dh:comparisons',JSON.stringify(this.comparisons));this.renderFavorites()}
   recommend(){const use=(document.getElementById('quizUse')?.value||'').toLowerCase(),arch=(document.getElementById('quizArch')?.value||'').toLowerCase(),diff=document.getElementById('quizDifficulty')?.value||'';const ranked=this.systems.map(s=>{let score=0;const hay=[s.description,s.type,s.base,...s.category,...s.useCases].join(' ').toLowerCase();if(hay.includes(use))score+=6;if(arch&&s.architecture.join(' ').toLowerCase().includes(arch))score+=4;if(s.difficulty===diff)score+=3;if(use==='gaming'&&s.type==='Gaming')score+=8;if(use==='mobile'&&s.type==='Mobile')score+=8;if(use==='old pc'&&s.category.some(x=>/old|lightweight/i.test(x)))score+=6;return {...s,score}}).filter(s=>s.score>0).sort((a,b)=>b.score-a.score).slice(0,5);document.getElementById('quizResults').innerHTML=ranked.map(s=>`<button class="recommend-item" data-act="open" data-os="${this.esc(s.id)}"><span>${this.esc(s.name)}</span><small>${this.esc(s.difficulty||s.type)}</small></button>`).join('')||'<p>No strong match found. Try broader answers.</p>'}
   async initAuth(){if(!window.DistroHubSupabase)return;try{const sb=await window.DistroHubSupabase.loadClient();if(!sb)return;const {data}=await sb.auth.getUser();this.setUser(data?.user||null);sb.auth.onAuthStateChange((_e,s)=>this.setUser(s?.user||null))}catch(e){console.warn('[DistroHub] Auth unavailable',e)}}
   setUser(user){this.user=user;this.setText('accountLabel',user?(user.email?.split('@')[0]||'Account'):'Sign in');if(user)this.toast('Signed in. Favorites now sync across your devices.')}
@@ -163,7 +173,39 @@ class DistroHubApp {
     show('rememberDeviceRow',mode==='login'||mode==='signup');show('authForgot',mode==='login');show('authSwitch',mode!=='update');
     email.required=mode!=='update';password.required=mode!=='reset';password.value='';
     password.autocomplete=mode==='login'?'current-password':'new-password';
-    this.authNotice('');
+    this.authNotice('');this.fieldError('authEmailError','');this.fieldError('authPasswordError','');
+  }
+  fieldError(id,text){
+    const el=document.getElementById(id);if(!el)return;
+    el.textContent=text;el.hidden=!text;
+    document.querySelector(`[aria-describedby="${id}"]`)?.setAttribute('aria-invalid',String(Boolean(text)));
+  }
+  /* Names the exact problem next to the field that has it. */
+  checkAuthFields(){
+    const email=document.getElementById('authEmail'),password=document.getElementById('authPassword'),value=email.value.trim();
+    const e=this.authMode==='update'?'':!value?'Enter your email address.':!value.includes('@')?'The @ is missing from this address.':!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)?'This address is not complete. It should look like name@example.com':'';
+    const p=this.authMode==='reset'?'':!password.value?'Enter a password.':this.authMode!=='login'&&password.value.length<8?'This password is too short. Use at least 8 characters.':'';
+    this.fieldError('authEmailError',e);this.fieldError('authPasswordError',p);
+    if(e)email.focus();else if(p)password.focus();
+    return !e&&!p;
+  }
+  authError(error){
+    const text={
+      invalid_credentials:'Wrong email or password.',
+      email_not_confirmed:'This account is not confirmed yet. Open the link in the email we sent you.',
+      user_already_exists:'There is already an account with this email. Sign in or reset the password.',
+      email_exists:'There is already an account with this email. Sign in or reset the password.',
+      email_address_invalid:'This email address was not accepted. Check it for typing mistakes.',
+      weak_password:'This password is too easy to guess. Make it longer or add numbers.',
+      same_password:'This is already your password. Choose a different one.',
+      session_expired:'This link has expired or was already used. Ask for a new one.',
+      over_email_send_rate_limit:'Too many emails were sent. Wait an hour and try again.',
+      over_request_rate_limit:'Too many attempts. Wait a few minutes and try again.'
+    }[error?.code];
+    if(text)return text;
+    if(navigator.onLine===false)return 'This device is offline. Connect to the internet and try again.';
+    if(error?.name==='AuthRetryableFetchError')return 'Signing in is not available right now. Try again later.';
+    return error?.message||'Signing in is not available right now. Try again later.';
   }
   authNotice(text){const el=document.getElementById('authNotice');if(el){el.textContent=text;el.classList.toggle('hidden',!text)}}
   switchAuth(){this.setAuthMode(this.authMode==='login'?'signup':'login')}
@@ -177,7 +219,7 @@ class DistroHubApp {
   }
   async authSubmit(e){
     e.preventDefault();
-    const button=document.getElementById('authSubmit');if(button.disabled)return;
+    const button=document.getElementById('authSubmit');if(button.disabled||!this.checkAuthFields())return;
     button.disabled=true;this.authNotice('');
     try{
       const sb=await DistroHubSupabase.loadClient();
@@ -192,20 +234,24 @@ class DistroHubApp {
       }
       if(this.authMode==='update'){
         const {error}=await sb.auth.updateUser({password});
-        if(error)return this.authNotice(error.message);
+        if(error)return this.authNotice(this.authError(error));
         await sb.auth.signOut({scope:'others'}).catch(()=>{}); // a stolen session ends with the old password
         this.closeAuth();this.setAuthMode('login');return this.toast('Password changed. You are signed in.');
       }
       const result=this.authMode==='login'?await sb.auth.signInWithPassword({email,password}):await sb.auth.signUp({email,password,options:{data:{username},emailRedirectTo:redirect}});
-      if(result.error)return this.authNotice(result.error.code==='invalid_credentials'?'Wrong email or password.':result.error.message);
+      if(result.error)return this.authNotice(this.authError(result.error));
       const created=this.authMode==='signup';
       this.closeAuth();this.toast(created?'Account created. Check your email if verification is required.':'Signed in');
     }catch{this.authNotice('Signing in is not available right now. Try again later.')}
     finally{button.disabled=false}
   }
   async signOut(){try{const sb=await DistroHubSupabase.loadClient();if(sb)await sb.auth.signOut()}catch{}this.setUser(null);this.toast('Signed out.')}
-  toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('dh:theme',document.body.classList.contains('light')?'light':'dark')}
+  toggleTheme(){
+    const flip=()=>{document.body.classList.toggle('light');localStorage.setItem('dh:theme',document.body.classList.contains('light')?'light':'dark')};
+    // The whole page fades as one picture instead of each part changing at its own pace.
+    if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(flip);else flip();
+  }
   updateStats(){this.setText('favoriteCount',this.favorites.size);this.setText('historyCount',this.history.length);this.setText('comparisonCount',this.comparisons.length)}
   toast(msg){const t=document.getElementById('toast');if(!t)return;t.textContent=msg;t.classList.add('show');clearTimeout(this.toastTimer);this.toastTimer=setTimeout(()=>t.classList.remove('show'),4000)}
 }
-window.addEventListener('DOMContentLoaded',()=>{window.app=new DistroHubApp();if(localStorage.getItem('dh:theme')==='light')document.body.classList.add('light')});
+window.addEventListener('DOMContentLoaded',()=>{window.app=new DistroHubApp()});

@@ -1,9 +1,9 @@
 /* OSPulse AI advisor. Logical properties keep it correct in Hebrew and Arabic. */
-.advisor-fab{position:fixed;inset-block-end:22px;inset-inline-end:22px;z-index:9000;display:flex;align-items:center;gap:9px;height:48px;padding:0 18px;border:1px solid var(--line2);border-radius:10px;background:var(--surface2);color:var(--text);font:500 14px var(--sans);cursor:pointer;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.advisor-fab{position:fixed;inset-block-end:22px;inset-inline-end:22px;z-index:9000;display:flex;align-items:center;gap:9px;height:48px;padding:0 18px;border:1px solid var(--line2);border-radius:10px;background:var(--surface2);color:var(--text);font:500 14px var(--sans);cursor:pointer;box-shadow:var(--shadow)}
 .advisor-fab:hover{background:var(--surface2)}
 .advisor-fab i{color:var(--accent-text)}
 .advisor-fab[hidden]{display:none}
-.advisor{position:fixed;inset-block-end:22px;inset-inline-end:22px;z-index:20000;display:flex;flex-direction:column;width:min(410px,calc(100vw - 32px));height:min(620px,calc(100dvh - 44px));border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--text);box-shadow:0 30px 90px rgba(0,0,0,.55);overflow:hidden}
+.advisor{position:fixed;inset-block-end:22px;inset-inline-end:22px;z-index:20000;display:flex;flex-direction:column;width:min(410px,calc(100vw - 32px));height:min(620px,calc(100dvh - 44px));border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--text);box-shadow:var(--shadow);overflow:hidden}
 .advisor[hidden]{display:none}
 .advisor-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;border-bottom:1px solid var(--line)}
 .advisor-head h2{font:500 17px var(--sans),sans-serif}
@@ -23,6 +23,6 @@
 .advisor-form textarea{flex:1;min-height:44px;max-height:120px;resize:none;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);font:400 1rem/1.4 var(--sans)}
 .advisor-form button{width:44px;height:44px;flex:none;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-size:1rem;cursor:pointer}
 .advisor-form button:disabled{opacity:.45;cursor:default}
-.advisor-privacy{padding:0 16px 12px;color:var(--muted);font-size:.74rem;line-height:1.45}
+.advisor-privacy{padding:0 16px 12px;color:var(--muted);font-size:13px;line-height:1.45}
 .advisor :focus-visible,.advisor-fab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:560px){.advisor{inset:0;width:100%;height:100dvh;border:0;border-radius:0}.advisor-fab{inset-block-end:16px;inset-inline-end:16px;width:52px;height:52px;padding:0;justify-content:center;font-size:18px}.advisor-fab span{display:none}}

@@ -5,3 +5,8 @@ supabase/functions/.env
 node_modules/
 *.pem
 *.key
+
+# local test screenshots
+/*.png
+!/preview.png
+!/icon-180.png
