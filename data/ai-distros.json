@@ -1,5 +1,36 @@
 [
   {
+    "id": "ai-fascodenetalterlinux",
+    "name": "Alter Linux",
+    "type": "Linux",
+    "description": "Japanese Arch Linux-derived desktop distribution offering graphical live environments tailored for Japanese users.",
+    "category": [
+      "Desktop",
+      "Rolling Release",
+      "Beginner Friendly"
+    ],
+    "useCases": [
+      "Desktop",
+      "Rolling Release",
+      "Beginner Friendly"
+    ],
+    "base": "Arch Linux",
+    "desktop": "XFCE",
+    "packageManager": "pacman",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Beginner",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://fascode.net/en/projects/linux/alter/",
+    "download": "https://fascode.net/en/projects/linux/alter/",
+    "docs": "https://fascode.net/en/projects/linux/alter/",
+    "sourceRepo": "FascodeNet/alterlinux",
+    "addedBy": "ai",
+    "addedAt": "2026-12-27"
+  },
+  {
     "id": "ai-anduin2017anduinos",
     "name": "AnduinOS",
     "type": "Linux",
@@ -184,6 +215,41 @@
     "sourceRepo": "siderolabs/talos",
     "addedBy": "ai",
     "addedAt": "2026-12-24"
+  },
+  {
+    "id": "ai-xyprototinyhat",
+    "name": "Tiny Hat",
+    "type": "Linux",
+    "description": "A lightweight Linux distribution based on Arch Linux, designed for retro gaming and development on old x86 PCs with minimal RAM.",
+    "category": [
+      "Lightweight",
+      "Gaming",
+      "Development",
+      "Old Hardware"
+    ],
+    "useCases": [
+      "Lightweight",
+      "Gaming",
+      "Development",
+      "Old Hardware"
+    ],
+    "base": "Arch Linux",
+    "desktop": "dwl",
+    "packageManager": "pacman",
+    "architecture": [
+      "x86_64",
+      "x86",
+      "ARM64"
+    ],
+    "difficulty": "Beginner",
+    "license": "BSD-3-Clause",
+    "openSource": true,
+    "website": "https://roboticoverlords.org/tinyhat",
+    "download": "https://roboticoverlords.org/tinyhat",
+    "docs": "https://roboticoverlords.org/tinyhat",
+    "sourceRepo": "xyproto/tinyhat",
+    "addedBy": "ai",
+    "addedAt": "2026-12-27"
   },
   {
     "id": "ai-wildoriginswildos",

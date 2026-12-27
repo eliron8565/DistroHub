@@ -111,5 +111,33 @@
   "papercomputeco/stereOS": {
     "at": "2026-12-26",
     "result": "added"
+  },
+  "BullsEye0/ghost_eye": {
+    "at": "2026-12-27",
+    "result": "rejected",
+    "reason": "It is a Python-based information gathering tool, not an installable operating system."
+  },
+  "xyproto/tinyhat": {
+    "at": "2026-12-27",
+    "result": "added"
+  },
+  "FascodeNet/alterlinux": {
+    "at": "2026-12-27",
+    "result": "added"
+  },
+  "cutefishos/cutefish": {
+    "at": "2026-12-27",
+    "result": "rejected",
+    "reason": "It only offers a custom desktop and points users to build it on an existing Linux distribution, so it is not a complete OS with kernel and packages."
+  },
+  "SamNet-dev/conduit-manager": {
+    "at": "2026-12-27",
+    "result": "rejected",
+    "reason": "It is a management script/application for Psiphon Conduit nodes that runs on top of existing Linux distributions and requires Docker, not a standalone installab"
+  },
+  "ading2210/shimboot": {
+    "at": "2026-12-27",
+    "result": "rejected",
+    "reason": "The project describes itself as a collection of scripts and a bootloader patcher/toolchain for creating bootable images, not a standalone installable operating"
   }
 }
