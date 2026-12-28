@@ -139,5 +139,40 @@
     "at": "2026-12-27",
     "result": "rejected",
     "reason": "The project describes itself as a collection of scripts and a bootloader patcher/toolchain for creating bootable images, not a standalone installable operating"
+  },
+  "prozilla-os/ProzillaOS": {
+    "at": "2026-12-28",
+    "result": "rejected",
+    "reason": "Web-based React application that runs in a browser, not a downloadable or bootable operating system image."
+  },
+  "python-distro/distro": {
+    "at": "2026-12-28",
+    "result": "rejected",
+    "reason": "The project is a Python library for retrieving OS details, not a downloadable OS."
+  },
+  "nixys/nxs-backup": {
+    "at": "2026-12-28",
+    "result": "rejected",
+    "reason": "This project provides a backup utility, not a full OS; its README instructs users to download and unpack an archive and run binaries."
+  },
+  "openresty/openresty-packaging": {
+    "at": "2026-12-28",
+    "result": "rejected",
+    "reason": "The project provides packaging scripts and source files for building OpenResty packages, not a complete OS."
+  },
+  "rocky-linux/peridot": {
+    "at": "2026-12-28",
+    "result": "rejected",
+    "reason": "Peridot is described as a cloud-native build and release tool, not an OS that can be installed or booted."
+  },
+  "illvart/termux-alpine": {
+    "at": "2026-12-28",
+    "result": "rejected",
+    "reason": "website not reachable"
+  },
+  "SIMARSINGHRAYAT/LINUX-DISTROS-APP-CENTER": {
+    "at": "2026-12-28",
+    "result": "rejected",
+    "reason": "The project provides a collection of desktop shortcuts and wrappers rather than a full OS."
   }
 }
