@@ -2,6 +2,8 @@
   {
     "id":"holoiso",
     "name":"HoloISO",
+    "difficulty":"Advanced",
+    "packageManager":"pacman",
     "type":"Gaming",
     "gamingTags":["Steam","Steam Deck","Handheld","Console","HTPC"],
     "description":"Community-built Linux project that brings a SteamOS-style, controller-first experience to compatible non-Steam Deck hardware.",
@@ -23,6 +25,8 @@
   {
     "id":"ubuntu-gamepack",
     "name":"Ubuntu GamePack",
+    "difficulty":"Beginner",
+    "packageManager":"APT",
     "type":"Gaming",
     "gamingTags":["AAA Gaming","Steam","Retro Gaming","Performance","Desktop"],
     "description":"Ubuntu-based gaming-focused distribution bundled with Steam, Lutris, itch.io and tools for Linux, Windows, DOS and classic games.",

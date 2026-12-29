@@ -1,6 +1,7 @@
 [
   {
     "name": "Kali Linux",
+    "architecture": ["x86_64", "ARM64", "ARM"],
     "icon": "🛡️",
     "category": "Advanced",
     "base": "Debian",
@@ -37,6 +38,7 @@
   },
   {
     "name": "MX Linux",
+    "architecture": ["x86_64"],
     "icon": "🦋",
     "category": "Desktop",
     "base": "Debian",
@@ -73,6 +75,7 @@
   },
   {
     "name": "Nobara Linux",
+    "architecture": ["x86_64"],
     "icon": "🎮",
     "category": "Gaming",
     "base": "Fedora",
@@ -109,6 +112,7 @@
   },
   {
     "name": "Bazzite",
+    "architecture": ["x86_64"],
     "icon": "🕹️",
     "category": "Gaming",
     "base": "Fedora Atomic",
@@ -145,6 +149,7 @@
   },
   {
     "name": "Garuda Linux",
+    "architecture": ["x86_64"],
     "icon": "🐉",
     "category": "Gaming",
     "base": "Arch",
@@ -181,6 +186,7 @@
   },
   {
     "name": "NixOS",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "❄️",
     "category": "Advanced",
     "base": "Independent",
@@ -217,6 +223,7 @@
   },
   {
     "name": "Alpine Linux",
+    "architecture": ["x86_64", "ARM"],
     "icon": "🏔️",
     "category": "Server",
     "base": "Independent",
@@ -253,6 +260,7 @@
   },
   {
     "name": "Rocky Linux",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🪨",
     "category": "Server",
     "base": "RHEL-compatible",
@@ -289,6 +297,7 @@
   },
   {
     "name": "AlmaLinux",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🟢",
     "category": "Server",
     "base": "RHEL-compatible",
@@ -325,6 +334,7 @@
   },
   {
     "name": "Void Linux",
+    "architecture": ["x86_64", "ARM"],
     "icon": "⚫",
     "category": "Advanced",
     "base": "Independent",
@@ -361,6 +371,7 @@
   },
   {
     "name": "EndeavourOS",
+    "architecture": ["x86_64"],
     "icon": "🚀",
     "category": "Desktop",
     "base": "Arch",
@@ -397,6 +408,7 @@
   },
   {
     "name": "Tails",
+    "architecture": ["x86_64"],
     "icon": "🕵️",
     "category": "Privacy",
     "base": "Debian",
@@ -433,6 +445,7 @@
   },
   {
     "name": "Qubes OS",
+    "architecture": ["x86_64"],
     "icon": "🧊",
     "category": "Security",
     "base": "Fedora",
@@ -469,6 +482,7 @@
   },
   {
     "name": "Ubuntu Studio",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🎨",
     "category": "Creative",
     "base": "Ubuntu",
@@ -505,6 +519,7 @@
   },
   {
     "name": "Kubuntu",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "💙",
     "category": "Desktop",
     "base": "Ubuntu",
@@ -540,6 +555,7 @@
   },
   {
     "name": "Lubuntu",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "💡",
     "category": "Lightweight",
     "base": "Ubuntu",
@@ -575,6 +591,7 @@
   },
   {
     "name": "Raspberry Pi OS",
+    "architecture": ["ARM64", "ARM"],
     "icon": "🥧",
     "category": "ARM/Embedded",
     "base": "Debian",

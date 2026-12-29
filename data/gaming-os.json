@@ -2,6 +2,8 @@
   {
     "id": "steamos",
     "name": "SteamOS",
+    "difficulty": "Beginner",
+    "packageManager": "Flatpak",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",
@@ -61,6 +63,8 @@
   {
     "id": "nobara",
     "name": "Nobara Linux",
+    "difficulty": "Beginner",
+    "packageManager": "DNF",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",
@@ -90,6 +94,8 @@
   {
     "id": "chimeraos",
     "name": "ChimeraOS",
+    "difficulty": "Beginner",
+    "packageManager": "Flatpak",
     "type": "Gaming",
     "gamingTags": [
       "Steam",
@@ -118,6 +124,8 @@
   {
     "id": "cachyos",
     "name": "CachyOS",
+    "difficulty": "Intermediate",
+    "packageManager": "pacman",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",
@@ -147,6 +155,8 @@
   {
     "id": "garuda",
     "name": "Garuda Linux",
+    "difficulty": "Intermediate",
+    "packageManager": "pacman",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",
@@ -174,6 +184,8 @@
   {
     "id": "pikaos",
     "name": "PikaOS",
+    "difficulty": "Beginner",
+    "packageManager": "APT",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",
@@ -201,6 +213,8 @@
   {
     "id": "batocera",
     "name": "Batocera Linux",
+    "difficulty": "Beginner",
+    "packageManager": "Built-in updater",
     "type": "Gaming",
     "gamingTags": [
       "Retro Gaming",
@@ -231,6 +245,8 @@
   {
     "id": "recalbox",
     "name": "Recalbox",
+    "difficulty": "Beginner",
+    "packageManager": "Built-in updater",
     "type": "Gaming",
     "gamingTags": [
       "Retro Gaming",
@@ -260,6 +276,8 @@
   {
     "id": "lakka",
     "name": "Lakka",
+    "difficulty": "Beginner",
+    "packageManager": "Built-in updater",
     "type": "Gaming",
     "gamingTags": [
       "Retro Gaming",
@@ -289,6 +307,8 @@
   {
     "id": "playtron-gameos",
     "name": "Playtron GameOS",
+    "difficulty": "Beginner",
+    "packageManager": "System image updates",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",
@@ -318,6 +338,8 @@
   {
     "id": "regata-os",
     "name": "Regata OS",
+    "difficulty": "Beginner",
+    "packageManager": "Zypper",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",
@@ -346,6 +368,8 @@
   {
     "id": "winesapos",
     "name": "winesapOS",
+    "difficulty": "Intermediate",
+    "packageManager": "pacman",
     "type": "Gaming",
     "gamingTags": [
       "Steam",
@@ -374,6 +398,8 @@
   {
     "id": "drauger-os",
     "name": "Drauger OS",
+    "difficulty": "Beginner",
+    "packageManager": "APT",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",
@@ -402,6 +428,8 @@
   {
     "id": "rocknix",
     "name": "ROCKNIX",
+    "difficulty": "Intermediate",
+    "packageManager": "Built-in updater",
     "type": "Gaming",
     "gamingTags": [
       "Retro Gaming",
@@ -430,6 +458,8 @@
   {
     "id": "knulli",
     "name": "Knulli",
+    "difficulty": "Intermediate",
+    "packageManager": "Built-in updater",
     "type": "Gaming",
     "gamingTags": [
       "Retro Gaming",
@@ -458,6 +488,8 @@
   {
     "id": "retropie",
     "name": "RetroPie",
+    "difficulty": "Intermediate",
+    "packageManager": "APT / RetroPie-Setup",
     "type": "Gaming",
     "gamingTags": [
       "Retro Gaming",
@@ -488,6 +520,8 @@
   {
     "id": "amber-elec",
     "name": "AmberELEC",
+    "difficulty": "Intermediate",
+    "packageManager": "Built-in updater",
     "type": "Gaming",
     "gamingTags": [
       "Retro Gaming",
@@ -515,6 +549,8 @@
   {
     "id": "omarchy",
     "name": "Omarchy",
+    "difficulty": "Advanced",
+    "packageManager": "pacman",
     "type": "Gaming",
     "gamingTags": [
       "AAA Gaming",

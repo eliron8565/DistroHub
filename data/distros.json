@@ -1,6 +1,7 @@
 [
   {
     "name": "Ubuntu",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🐧",
     "category": "Desktop/Server",
     "base": "Debian",
@@ -22,6 +23,7 @@
   },
   {
     "name": "Deepin OS",
+    "architecture": ["x86_64", "ARM64", "LoongArch"],
     "icon": "🌊",
     "category": "Desktop",
     "base": "Debian",
@@ -43,6 +45,7 @@
   },
   {
     "name": "Linux Mint",
+    "architecture": ["x86_64"],
     "icon": "🍃",
     "category": "Desktop",
     "base": "Ubuntu/Debian",
@@ -64,6 +67,7 @@
   },
   {
     "name": "Elementary OS",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "◉",
     "category": "Desktop",
     "base": "Ubuntu",
@@ -85,6 +89,7 @@
   },
   {
     "name": "Zorin OS",
+    "architecture": ["x86_64"],
     "icon": "🔷",
     "category": "Desktop",
     "base": "Ubuntu",
@@ -106,6 +111,7 @@
   },
   {
     "name": "Pop!_OS",
+    "architecture": ["x86_64"],
     "icon": "⭐",
     "category": "Desktop",
     "base": "Ubuntu",
@@ -127,6 +133,7 @@
   },
   {
     "name": "Fedora",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🎩",
     "category": "Desktop",
     "base": "Independent",
@@ -148,6 +155,7 @@
   },
   {
     "name": "Manjaro",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🎲",
     "category": "Desktop",
     "base": "Arch",
@@ -169,6 +177,7 @@
   },
   {
     "name": "Debian",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🌀",
     "category": "Universal",
     "base": "Independent",
@@ -190,6 +199,7 @@
   },
   {
     "name": "openSUSE",
+    "architecture": ["x86_64", "ARM64", "PowerPC", "s390x"],
     "icon": "🦎",
     "category": "Desktop/Server",
     "base": "Independent",
@@ -211,6 +221,7 @@
   },
   {
     "name": "Arch Linux",
+    "architecture": ["x86_64"],
     "icon": "Ⓐ",
     "category": "Advanced",
     "base": "Independent",
@@ -232,6 +243,7 @@
   },
   {
     "name": "Linux Lite",
+    "architecture": ["x86_64"],
     "icon": "⚡",
     "category": "Desktop",
     "base": "Debian/Ubuntu",
@@ -253,6 +265,7 @@
   },
   {
     "name": "Lubuntu",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🍊",
     "category": "Desktop",
     "base": "Ubuntu",
@@ -274,6 +287,7 @@
   },
   {
     "name": "KDE Neon",
+    "architecture": ["x86_64"],
     "icon": "💎",
     "category": "Desktop",
     "base": "Ubuntu LTS",
@@ -295,6 +309,7 @@
   },
   {
     "name": "Solus",
+    "architecture": ["x86_64"],
     "icon": "🔆",
     "category": "Desktop",
     "base": "Independent",
@@ -316,6 +331,7 @@
   },
   {
     "name": "Xubuntu",
+    "architecture": ["x86_64"],
     "icon": "🎯",
     "category": "Desktop",
     "base": "Ubuntu",
@@ -337,6 +353,7 @@
   },
   {
     "name": "CentOS",
+    "architecture": ["x86_64", "ARM64", "PowerPC", "s390x"],
     "icon": "⚙️",
     "category": "Server",
     "base": "Red Hat",
@@ -358,6 +375,7 @@
   },
   {
     "name": "Kali Linux",
+    "architecture": ["x86_64", "ARM64", "ARM"],
     "icon": "☠️",
     "category": "Security",
     "base": "Debian",
@@ -379,6 +397,7 @@
   },
   {
     "name": "AlmaLinux",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🌳",
     "category": "Server",
     "base": "Red Hat",
@@ -400,6 +419,7 @@
   },
   {
     "name": "Rocky Linux",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🪨",
     "category": "Server",
     "base": "Red Hat",
@@ -421,6 +441,7 @@
   },
   {
     "name": "Kubuntu",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🔷",
     "category": "Desktop",
     "base": "Ubuntu",
@@ -442,6 +463,7 @@
   },
   {
     "name": "Ubuntu MATE",
+    "architecture": ["x86_64", "ARM64"],
     "icon": "🤖",
     "category": "Desktop",
     "base": "Ubuntu",
