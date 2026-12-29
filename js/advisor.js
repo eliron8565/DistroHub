@@ -48,9 +48,15 @@
     }).filter(x => x.score).sort((a, b) => b.score - a.score || (a.s.difficulty === 'Beginner' ? -1 : 0) - (b.s.difficulty === 'Beginner' ? -1 : 0) || a.s.name.localeCompare(b.s.name)).slice(0, 3).map(x => x.s.name);
   }
 
+  // dir="auto" looks only at the first letter, so a Hebrew answer that starts with "4GB" or a system name came out left to right.
+  function direction(text) {
+    const rtl = (text.match(/[\u0590-\u08ff]/g) || []).length, ltr = (text.match(/[a-z\u00c0-\u024f\u0400-\u04ff]/gi) || []).length;
+    return rtl && rtl >= ltr / 2 ? 'rtl' : 'ltr';
+  }
+
   // textContent only: an answer can never become HTML.
   function say(who, text) {
-    const el = make('div', { className: `advisor-msg ${who}`, textContent: text, dir: 'auto' });
+    const el = make('div', { className: `advisor-msg ${who}`, textContent: text, dir: direction(text) });
     els.log.append(el); els.log.scrollTop = els.log.scrollHeight; return el;
   }
   function offer(names) {

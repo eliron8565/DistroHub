@@ -190,7 +190,7 @@ kbd{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 
 .compare-builder{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;align-items:end;max-width:900px}
 .versus{display:none}
 .compare-table{margin-top:32px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
-.compare-head,.compare-row{display:grid;grid-template-columns:.7fr 1fr 1fr}
+.compare-head,.compare-row{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);overflow-wrap:anywhere}
 .compare-head>*,.compare-row>*{padding:12px 20px;unicode-bidi:plaintext;text-align:start}
 .compare-head{background:var(--surface2)}
 .compare-head>div{color:var(--faint);font-size:14px}
@@ -314,7 +314,7 @@ button.oslab-badge{border-color:var(--line)}
   .boot-pane h2{margin-top:32px;max-width:60%}.boot-pane p{min-height:0;margin-top:48px}
   .system-grid,.gaming-grid,.family-grid{grid-template-columns:1fr}
   .section-head{align-items:flex-start;flex-direction:column}.section-head h2,.gaming-hero h2,.oslab-hero h2{font-size:28px}
-  .compare-builder,.quiz-grid{grid-template-columns:1fr}.compare-head>*,.compare-row>*{padding:12px}
+  .compare-builder,.quiz-grid{grid-template-columns:1fr}.compare-head>*,.compare-row>*{padding:12px 8px}.compare-head,.compare-row{grid-template-columns:minmax(0,.85fr) minmax(0,1fr) minmax(0,1fr)}
   .dashboard-grid{gap:24px;justify-content:space-between}.dashboard-card{flex-direction:column;gap:0;font-size:14px}
   .detail-grid,.requirements-grid{grid-template-columns:1fr}.oslab-tree>ul{grid-template-columns:1fr}
   .modal,.auth-modal,.profile-modal,.owner-modal{padding:12px}.modal-card,.auth-card,.profile-card,.owner-card{padding:20px;max-height:calc(100dvh - 24px)}
