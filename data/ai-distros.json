@@ -60,6 +60,36 @@
     "addedAt": "2026-12-25"
   },
   {
+    "id": "ai-aiursoftwebanduinos2",
+    "name": "AnduinOS 2",
+    "type": "Linux",
+    "description": "AnduinOS is an Ubuntu-based desktop Linux distribution providing a bootable live and installation image for new Linux users.",
+    "category": [
+      "Desktop",
+      "Beginner Friendly"
+    ],
+    "useCases": [
+      "Desktop",
+      "Beginner Friendly"
+    ],
+    "base": "Ubuntu",
+    "desktop": "—",
+    "packageManager": "apt",
+    "architecture": [
+      "x86_64",
+      "ARM64"
+    ],
+    "difficulty": "Beginner",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://www.anduinos.com/",
+    "download": "https://www.anduinos.com/",
+    "docs": "https://www.anduinos.com/",
+    "sourceRepo": "AiursoftWeb/AnduinOS-2",
+    "addedBy": "ai",
+    "addedAt": "2026-12-29"
+  },
+  {
     "id": "ai-furroslinuxfurros",
     "name": "FurrOS",
     "type": "Linux",
@@ -123,6 +153,35 @@
     "addedAt": "2026-12-26"
   },
   {
+    "id": "ai-badanticsnullseclinux",
+    "name": "NullSec Linux",
+    "type": "Linux",
+    "description": "A security-focused Linux distribution that ships with a custom kernel and over 100 tools for penetration testing, AI/ML, and hardware hacking.",
+    "category": [
+      "Desktop"
+    ],
+    "useCases": [
+      "Desktop"
+    ],
+    "base": "Debian",
+    "desktop": "empty",
+    "packageManager": "—",
+    "architecture": [
+      "x86_64",
+      "ARM64",
+      "RISC-V"
+    ],
+    "difficulty": "Intermediate",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://nullsec.us/",
+    "download": "https://nullsec.us/",
+    "docs": "https://nullsec.us/",
+    "sourceRepo": "bad-antics/nullsec-linux",
+    "addedBy": "ai",
+    "addedAt": "2026-12-29"
+  },
+  {
     "id": "ai-zhovneronefilelinux",
     "name": "One File Linux",
     "type": "Linux",
@@ -152,6 +211,37 @@
     "sourceRepo": "zhovner/OneFileLinux",
     "addedBy": "ai",
     "addedAt": "2026-12-26"
+  },
+  {
+    "id": "ai-paperplaneospaperplane",
+    "name": "PaperPlane",
+    "type": "Linux",
+    "description": "A read-only Linux distribution for retro gaming handhelds that boots quickly into a game menu with RetroArch and PPSSPP emulation.",
+    "category": [
+      "Lightweight",
+      "Gaming",
+      "Rolling Release"
+    ],
+    "useCases": [
+      "Lightweight",
+      "Gaming",
+      "Rolling Release"
+    ],
+    "base": "Independent",
+    "desktop": "PaperPlane menu",
+    "packageManager": "—",
+    "architecture": [
+      "ARM64"
+    ],
+    "difficulty": "Advanced",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://paperplane.gg/",
+    "download": "https://paperplane.gg/",
+    "docs": "https://paperplane.gg/",
+    "sourceRepo": "PaperPlaneOS/paperplane",
+    "addedBy": "ai",
+    "addedAt": "2026-12-29"
   },
   {
     "id": "ai-papercomputecostereos",

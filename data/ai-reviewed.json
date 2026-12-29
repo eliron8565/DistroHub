@@ -174,5 +174,47 @@
     "at": "2026-12-28",
     "result": "rejected",
     "reason": "The project provides a collection of desktop shortcuts and wrappers rather than a full OS."
+  },
+  "hasanhuseyinakin/Radix-Linux": {
+    "at": "2026-12-29",
+    "result": "rejected",
+    "reason": "The project is a build-from-zero beta source archive that requires compiling from source, so it is not a ready-to-install distribution."
+  },
+  "PaperPlaneOS/paperplane": {
+    "at": "2026-12-29",
+    "result": "added"
+  },
+  "on-my-machine-works/kali-on-cardputerzero": {
+    "at": "2026-12-29",
+    "result": "rejected",
+    "reason": "evidence not found in README"
+  },
+  "BioArchLinux/Packages": {
+    "at": "2026-12-29",
+    "result": "rejected",
+    "reason": "It is a package repository for bioinformatics software targeting existing Arch Linux systems, not a standalone installable OS."
+  },
+  "AiursoftWeb/AnduinOS-2": {
+    "at": "2026-12-29",
+    "result": "added"
+  },
+  "jhuntwork/merelinux": {
+    "at": "2026-12-29",
+    "result": "rejected",
+    "reason": "It describes itself as an independent distribution but is under active development with no installer and no readily downloadable bootable image; the repository"
+  },
+  "SIMARSINGHRAYAT/LINUX-SHORTCUT-CENTER": {
+    "at": "2026-12-29",
+    "result": "rejected",
+    "reason": "The project is a desktop utility that provides shortcuts and AI app guides, not a full OS."
+  },
+  "firesim/FireMarshal": {
+    "at": "2026-12-29",
+    "result": "rejected",
+    "reason": "FireMarshal is a workload management tool, not a bootable operating system."
+  },
+  "bad-antics/nullsec-linux": {
+    "at": "2026-12-29",
+    "result": "added"
   }
 }
