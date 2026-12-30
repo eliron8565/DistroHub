@@ -119,6 +119,60 @@
     "addedAt": "2026-12-26"
   },
   {
+    "id": "ai-kairosiohadron",
+    "name": "Hadron",
+    "type": "Linux",
+    "description": "Hadron is a minimal, from-scratch Linux distribution built with vanilla components for secure boot and cloud use.",
+    "category": [
+      "Desktop"
+    ],
+    "useCases": [
+      "Desktop"
+    ],
+    "base": "Kairos",
+    "desktop": "empty",
+    "packageManager": "empty",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Beginner",
+    "license": "Apache-2.0",
+    "openSource": true,
+    "website": "https://hadron-linux.io/",
+    "download": "https://hadron-linux.io/",
+    "docs": "https://hadron-linux.io/",
+    "sourceRepo": "kairos-io/hadron",
+    "addedBy": "ai",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "ai-kirodubeskiroiso",
+    "name": "Kiro",
+    "type": "Linux",
+    "description": "Kiro is an Arch Linux distribution providing XFCE and Ohmychadwm tiling desktop, ready to install and use.",
+    "category": [
+      "Desktop"
+    ],
+    "useCases": [
+      "Desktop"
+    ],
+    "base": "Arch Linux",
+    "desktop": "XFCE",
+    "packageManager": "pacman",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Beginner",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://kiroproject.be/",
+    "download": "https://kiroproject.be/",
+    "docs": "https://kiroproject.be/",
+    "sourceRepo": "kirodubes/kiro-iso",
+    "addedBy": "ai",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": "ai-lordbasexlordos",
     "name": "LordOS",
     "type": "Linux",
@@ -151,6 +205,36 @@
     "sourceRepo": "lordbasex/LordOS",
     "addedBy": "ai",
     "addedAt": "2026-12-26"
+  },
+  {
+    "id": "ai-massoslinuxmassos",
+    "name": "MassOS",
+    "type": "Linux",
+    "description": "MassOS is a Linux distribution offering a downloadable operating system with Xfce desktop and installation media for x86_64 and ARM64 systems.",
+    "category": [
+      "Desktop",
+      "Lightweight"
+    ],
+    "useCases": [
+      "Desktop",
+      "Lightweight"
+    ],
+    "base": "Independent",
+    "desktop": "Xfce",
+    "packageManager": "—",
+    "architecture": [
+      "x86_64",
+      "ARM64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "See project",
+    "openSource": true,
+    "website": "https://massos.org/",
+    "download": "https://massos.org/",
+    "docs": "https://massos.org/",
+    "sourceRepo": "MassOS-Linux/MassOS",
+    "addedBy": "ai",
+    "addedAt": "2026-12-30"
   },
   {
     "id": "ai-badanticsnullseclinux",
@@ -373,5 +457,63 @@
     "sourceRepo": "wildorigins/wildos",
     "addedBy": "ai",
     "addedAt": "2026-12-26"
+  },
+  {
+    "id": "ai-wmtoswmtos",
+    "name": "WMT OS",
+    "type": "Linux",
+    "description": "A Debian-based Linux distribution for netbooks using the WonderMedia WM8505 SoC, providing installable disk images and hardware support.",
+    "category": [
+      "Lightweight",
+      "Old Hardware",
+      "Embedded"
+    ],
+    "useCases": [
+      "Lightweight",
+      "Old Hardware",
+      "Embedded"
+    ],
+    "base": "Debian",
+    "desktop": "—",
+    "packageManager": "apt",
+    "architecture": [
+      "ARM"
+    ],
+    "difficulty": "Intermediate",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://wmt-os.org/",
+    "download": "https://wmt-os.org/",
+    "docs": "https://wmt-os.org/",
+    "sourceRepo": "wmt-os/wmt-os",
+    "addedBy": "ai",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "ai-jantzen1212xxrioslite",
+    "name": "XXRI OS Lite",
+    "type": "Linux",
+    "description": "XXRI OS Lite offers a modern, lightweight desktop environment for older computers without needing a terminal or complex commands.",
+    "category": [
+      "Desktop"
+    ],
+    "useCases": [
+      "Desktop"
+    ],
+    "base": "Independent",
+    "desktop": "main desktop",
+    "packageManager": "—",
+    "architecture": [
+      "x86"
+    ],
+    "difficulty": "Beginner",
+    "license": "See project",
+    "openSource": true,
+    "website": "https://xxri.flows.best/",
+    "download": "https://xxri.flows.best/",
+    "docs": "https://xxri.flows.best/",
+    "sourceRepo": "jantzen1212/XXRI-OS-LITE",
+    "addedBy": "ai",
+    "addedAt": "2026-12-30"
   }
 ]

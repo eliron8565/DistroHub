@@ -216,5 +216,45 @@
   "bad-antics/nullsec-linux": {
     "at": "2026-12-29",
     "result": "added"
+  },
+  "MassOS-Linux/MassOS": {
+    "at": "2026-12-30",
+    "result": "added"
+  },
+  "GijsGoudzwaard/Image-Optimizer": {
+    "at": "2026-12-30",
+    "result": "rejected",
+    "reason": "The project is a single application for image compression, not a complete operating system."
+  },
+  "knadh/pkg.bot": {
+    "at": "2026-12-30",
+    "result": "rejected",
+    "reason": "pkg.bot is a package search engine web application, not an installable operating system"
+  },
+  "kairos-io/hadron": {
+    "at": "2026-12-30",
+    "result": "added"
+  },
+  "openRuyi-Project/openRuyi": {
+    "at": "2026-12-30",
+    "result": "rejected",
+    "reason": "README explicitly describes it as a repository of build configurations and scripts for packages, not a distributable OS image."
+  },
+  "jantzen1212/XXRI-OS-LITE": {
+    "at": "2026-12-30",
+    "result": "added"
+  },
+  "mominul/packhub": {
+    "at": "2026-12-30",
+    "result": "rejected",
+    "reason": "PackHub is a package repository service, not a complete operating system."
+  },
+  "wmt-os/wmt-os": {
+    "at": "2026-12-30",
+    "result": "added"
+  },
+  "kirodubes/kiro-iso": {
+    "at": "2026-12-30",
+    "result": "added"
   }
 }
