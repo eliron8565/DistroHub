@@ -90,6 +90,33 @@
     "addedAt": "2026-12-29"
   },
   {
+    "id": "ai-openedgeplatformedgemicrovisortoolkit",
+    "name": "Edge Microvisor Toolkit",
+    "type": "Linux",
+    "description": "Edge Microvisor Toolkit is a Linux-based operating system for edge AI workloads on Intel platforms, distributed as downloadable ISO images.",
+    "category": [
+      "Embedded"
+    ],
+    "useCases": [
+      "Embedded"
+    ],
+    "base": "Azure Linux",
+    "desktop": "—",
+    "packageManager": "—",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Advanced",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://docs.openedgeplatform.intel.com/dev/edge-microvisor-toolkit/index.html",
+    "download": "https://docs.openedgeplatform.intel.com/dev/edge-microvisor-toolkit/index.html",
+    "docs": "https://docs.openedgeplatform.intel.com/dev/edge-microvisor-toolkit/index.html",
+    "sourceRepo": "open-edge-platform/edge-microvisor-toolkit",
+    "addedBy": "ai",
+    "addedAt": "2026-12-31"
+  },
+  {
     "id": "ai-furroslinuxfurros",
     "name": "FurrOS",
     "type": "Linux",
@@ -205,6 +232,39 @@
     "sourceRepo": "lordbasex/LordOS",
     "addedBy": "ai",
     "addedAt": "2026-12-26"
+  },
+  {
+    "id": "ai-libretroludos",
+    "name": "LudOS",
+    "type": "Linux",
+    "description": "A minimal Linux distribution based on LibreELEC for running the Ludo frontend on PC and Raspberry Pi.",
+    "category": [
+      "Lightweight",
+      "Gaming",
+      "Embedded"
+    ],
+    "useCases": [
+      "Lightweight",
+      "Gaming",
+      "Embedded"
+    ],
+    "base": "LibreELEC",
+    "desktop": "—",
+    "packageManager": "—",
+    "architecture": [
+      "x86_64",
+      "ARM64",
+      "ARM"
+    ],
+    "difficulty": "Beginner",
+    "license": "See project",
+    "openSource": false,
+    "website": "https://ludo.libretro.com/",
+    "download": "https://ludo.libretro.com/",
+    "docs": "https://ludo.libretro.com/",
+    "sourceRepo": "libretro/LudOS",
+    "addedBy": "ai",
+    "addedAt": "2026-12-31"
   },
   {
     "id": "ai-massoslinuxmassos",
@@ -326,6 +386,39 @@
     "sourceRepo": "PaperPlaneOS/paperplane",
     "addedBy": "ai",
     "addedAt": "2026-12-29"
+  },
+  {
+    "id": "ai-mtsistemiskillfishos",
+    "name": "SkillFishOS",
+    "type": "Linux",
+    "description": "Steampunk-themed gaming Linux distribution based on Debian sid with KDE Plasma, custom kernel, and hardware-specific optimizations for AMD BC-250 compute board plus generic x86-64 support.",
+    "category": [
+      "Desktop",
+      "Lightweight",
+      "Gaming",
+      "Development"
+    ],
+    "useCases": [
+      "Desktop",
+      "Lightweight",
+      "Gaming",
+      "Development"
+    ],
+    "base": "Debian",
+    "desktop": "KDE Plasma",
+    "packageManager": "APT, Flatpak, Snap",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "GPL-3.0",
+    "openSource": true,
+    "website": "https://skillfishos.com/",
+    "download": "https://skillfishos.com/",
+    "docs": "https://skillfishos.com/",
+    "sourceRepo": "MTSistemi/SkillFishOS",
+    "addedBy": "ai",
+    "addedAt": "2026-12-31"
   },
   {
     "id": "ai-papercomputecostereos",

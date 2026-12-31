@@ -256,5 +256,37 @@
   "kirodubes/kiro-iso": {
     "at": "2026-12-30",
     "result": "added"
+  },
+  "adgsenpai/LinuxSoundUpgrade": {
+    "at": "2026-12-31",
+    "result": "rejected",
+    "reason": "The project is a guide for sound enhancement, not a distributable OS."
+  },
+  "open-edge-platform/edge-microvisor-toolkit": {
+    "at": "2026-12-31",
+    "result": "added"
+  },
+  "linuxhw/TestDays": {
+    "at": "2026-12-31",
+    "result": "rejected",
+    "reason": "website not reachable"
+  },
+  "libretro/LudOS": {
+    "at": "2026-12-31",
+    "result": "added"
+  },
+  "Rishabhbhasintopic/rltv-os": {
+    "at": "2026-12-31",
+    "result": "rejected",
+    "reason": "The project focuses on converting a PC into a TV with limited media features and lacks a full desktop environment, so it is a specialized media homestead rather"
+  },
+  "MTSistemi/SkillFishOS": {
+    "at": "2026-12-31",
+    "result": "added"
+  },
+  "chalkos-dev/chalkos": {
+    "at": "2026-12-31",
+    "result": "rejected",
+    "reason": "chalkos is a build and management toolkit (chalkctl, chalkbuild, chalklab) that generates immutable node images from user-supplied Nix flakes; the README itself"
   }
 }
