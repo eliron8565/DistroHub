@@ -288,5 +288,15 @@
     "at": "2026-12-31",
     "result": "rejected",
     "reason": "chalkos is a build and management toolkit (chalkctl, chalkbuild, chalklab) that generates immutable node images from user-supplied Nix flakes; the README itself"
+  },
+  "redroselinux/redroselinux": {
+    "at": "2027-01-01",
+    "result": "rejected",
+    "reason": "low confidence"
+  },
+  "ubuntu/ubuntu-project-docs": {
+    "at": "2027-01-01",
+    "result": "rejected",
+    "reason": "It is a documentation source repository for the Ubuntu project, not a downloadable or installable operating system."
   }
 }
