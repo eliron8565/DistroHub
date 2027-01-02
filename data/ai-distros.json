@@ -297,6 +297,35 @@
     "addedAt": "2026-12-30"
   },
   {
+    "id": "ai-shiolabsnamios",
+    "name": "namiOS",
+    "type": "Linux",
+    "description": "namiOS is an immutable Linux distribution configured through a declarative system file, with atomic generations and rollback.",
+    "category": [
+      "Desktop",
+      "Immutable"
+    ],
+    "useCases": [
+      "Desktop",
+      "Immutable"
+    ],
+    "base": "Independent",
+    "desktop": "niri",
+    "packageManager": "Nix",
+    "architecture": [
+      "x86_64"
+    ],
+    "difficulty": "Intermediate",
+    "license": "MIT",
+    "openSource": true,
+    "website": "https://namios.dev/namios",
+    "download": "https://namios.dev/namios",
+    "docs": "https://namios.dev/namios",
+    "sourceRepo": "shiolabs/namios",
+    "addedBy": "ai",
+    "addedAt": "2027-01-02"
+  },
+  {
     "id": "ai-badanticsnullseclinux",
     "name": "NullSec Linux",
     "type": "Linux",

@@ -298,5 +298,9 @@
     "at": "2027-01-01",
     "result": "rejected",
     "reason": "It is a documentation source repository for the Ubuntu project, not a downloadable or installable operating system."
+  },
+  "shiolabs/namios": {
+    "at": "2027-01-02",
+    "result": "added"
   }
 }
